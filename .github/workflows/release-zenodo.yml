@@ -90,11 +90,14 @@ jobs:
           sha256sum "$ARCHIVE" > "${ARCHIVE}.sha256"
 
       - name: Deposit snapshot to Zenodo
-        if: secrets.ZENODO_TOKEN != ''
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
           PUBLISH_ZENODO: ${{ github.event_name == 'release' || inputs.publish_zenodo == true }}
         run: |
+          if [ -z "${ZENODO_TOKEN:-}" ]; then
+            echo "Skipping Zenodo deposit (ZENODO_TOKEN secret not configured)"
+            exit 0
+          fi
           python3 - <<'PY'
           import json
           import os

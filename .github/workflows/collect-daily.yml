@@ -96,11 +96,15 @@ jobs:
           fi
 
       - name: Push Parquet, rollups, and status.json to Hugging Face
-        if: always() && secrets.HF_TOKEN != ''
+        if: always()
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_REPO: ${{ secrets.HF_REPO || 'au-fuel-archive/au-fuel-prices' }}
         run: |
+          if [ -z "${HF_TOKEN:-}" ]; then
+            echo "Skipping Hugging Face push (HF_TOKEN secret not configured)"
+            exit 0
+          fi
           python3 scripts/hf_sync.py push \
             --repo "$HF_REPO" \
             --data-dir ./data \
