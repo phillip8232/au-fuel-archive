@@ -1,6 +1,6 @@
 import { renderFuelChart } from "./chart.js";
 
-const DEFAULT_DATASET_URL = "https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices";
+const DEFAULT_DATASET_URL = "https://huggingface.co/datasets/zone8232/au-fuel-prices";
 const ADAPTER_ORDER = ["NSW", "TAS", "VIC", "QLD", "WA", "SA", "NT", "TGP"];
 
 export function formatCpl(val) {

@@ -1,6 +1,6 @@
 {
   "generated_at_utc": "2026-12-15T07:00:00Z",
-  "dataset_url": "https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices",
+  "dataset_url": "https://huggingface.co/datasets/zone8232/au-fuel-prices",
   "fuels": [
     "U91",
     "E10",
