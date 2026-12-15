@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "generated_at_utc": "2026-12-15T11:19:52Z",
   "dataset_url": "https://huggingface.co/datasets/zone8232/au-fuel-prices",
   "fuels": [
     "U91",
@@ -12,24 +12,24 @@
       "slug": "sydney",
       "state": "NSW",
       "file": "cities/sydney.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     },
     {
       "city": "Melbourne",
       "slug": "melbourne",
       "state": "VIC",
       "file": "cities/melbourne.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     },
     {
       "city": "Brisbane",
       "slug": "brisbane",
       "state": "QLD",
       "file": "cities/brisbane.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     },
     {
       "city": "Perth",
@@ -37,31 +37,31 @@
       "state": "WA",
       "file": "cities/perth.json",
       "latest_date": "2026-12-15",
-      "days_count": 14
+      "days_count": 2
     },
     {
       "city": "Adelaide",
       "slug": "adelaide",
       "state": "SA",
       "file": "cities/adelaide.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     },
     {
       "city": "Hobart",
       "slug": "hobart",
       "state": "TAS",
       "file": "cities/hobart.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     },
     {
       "city": "Darwin",
       "slug": "darwin",
       "state": "NT",
       "file": "cities/darwin.json",
-      "latest_date": "2026-12-15",
-      "days_count": 14
+      "latest_date": null,
+      "days_count": 0
     }
   ]
 }
