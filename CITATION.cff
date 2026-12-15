@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Unified Australian Fuel Price & Cycle Archive"
+message: "If you use this software or the derived fuel price datasets, please cite this repository and preserve upstream government and AIP attributions in ATTRIBUTION.md."
+type: software
+authors:
+  - name: "au-fuel-archive contributors"
+license: "MIT OR Apache-2.0"
+repository-code: "https://github.com/au-fuel-archive/au-fuel-archive"
+url: "https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices"
+keywords:
+  - australia
+  - fuel-prices
+  - price-cycle
+  - parquet
+  - terminal-gate-price
+  - open-data

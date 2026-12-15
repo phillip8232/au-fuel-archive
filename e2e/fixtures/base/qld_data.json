@@ -1,0 +1,85 @@
+{
+  "Brands": [
+    {"BrandId": 1, "Name": "Shell"},
+    {"BrandId": 2, "Name": "BP"},
+    {"BrandId": 3, "Name": "Ampol"}
+  ],
+  "Fuels": [
+    {"FuelId": 2, "Name": "Unleaded"},
+    {"FuelId": 12, "Name": "e10"},
+    {"FuelId": 5, "Name": "Premium Unleaded 95"},
+    {"FuelId": 8, "Name": "Premium Unleaded 98"},
+    {"FuelId": 3, "Name": "Diesel"},
+    {"FuelId": 14, "Name": "Premium Diesel"},
+    {"FuelId": 4, "Name": "LPG"},
+    {"FuelId": 19, "Name": "E85"},
+    {"FuelId": 21, "Name": "AdBlue"}
+  ],
+  "GeographicRegions": [
+    {"GeoRegionId": 1, "GeoRegionLevel": 3, "Name": "Queensland", "Abbrev": "QLD", "GeoRegionParentId": null},
+    {"GeoRegionId": 10, "GeoRegionLevel": 2, "Name": "Greater Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 1},
+    {"GeoRegionId": 11, "GeoRegionLevel": 2, "Name": "Townsville Region", "Abbrev": "TSV", "GeoRegionParentId": 1},
+    {"GeoRegionId": 101, "GeoRegionLevel": 1, "Name": "Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 10},
+    {"GeoRegionId": 102, "GeoRegionLevel": 1, "Name": "Fortitude Valley", "Abbrev": "FV", "GeoRegionParentId": 10},
+    {"GeoRegionId": 111, "GeoRegionLevel": 1, "Name": "Townsville", "Abbrev": "TSV", "GeoRegionParentId": 11}
+  ],
+  "S": [
+    {
+      "S": 61001,
+      "N": "Shell Brisbane City",
+      "A": "180 Adelaide St",
+      "B": 1,
+      "P": "4000",
+      "G1": 101,
+      "G2": 10,
+      "G3": 1,
+      "G4": 0,
+      "G5": 0,
+      "Lat": -27.4678,
+      "Lng": 153.0251,
+      "M": "2026-12-15T05:00:00Z"
+    },
+    {
+      "S": 61002,
+      "N": "BP Fortitude Valley",
+      "A": "300 Wickham St",
+      "B": 2,
+      "P": "4006",
+      "G1": 102,
+      "G2": 10,
+      "G3": 1,
+      "G4": 0,
+      "G5": 0,
+      "Lat": -27.4561,
+      "Lng": 153.0352,
+      "M": "2026-12-15T05:00:00Z"
+    },
+    {
+      "S": 61003,
+      "N": "Ampol Townsville",
+      "A": "12 Flinders St",
+      "B": 3,
+      "P": "4810",
+      "G1": 111,
+      "G2": 11,
+      "G3": 1,
+      "G4": 0,
+      "G5": 0,
+      "Lat": -19.259,
+      "Lng": 146.8169,
+      "M": "2026-12-15T05:00:00Z"
+    }
+  ],
+  "SitePrices": [
+    {"SiteId": 61001, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 1999},
+    {"SiteId": 61001, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 1979},
+    {"SiteId": 61001, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 2039},
+    {"SiteId": 61001, "FuelId": 21, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 1750},
+    {"SiteId": 61002, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00", "Price": 1959},
+    {"SiteId": 61002, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00", "Price": 1939},
+    {"SiteId": 61002, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00", "Price": 2015},
+    {"SiteId": 61002, "FuelId": 8,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00", "Price": 9999},
+    {"SiteId": 61003, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:30:00", "Price": 2059},
+    {"SiteId": 61003, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:30:00", "Price": 2099}
+  ]
+}

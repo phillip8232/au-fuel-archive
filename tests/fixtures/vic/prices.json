@@ -1,0 +1,56 @@
+{
+  "fuelPriceDetails": [
+    {
+      "fuelStation": {
+        "id": "a019r00000iRqP0AA0",
+        "name": "7-Eleven Melbourne Central",
+        "brandId": "b-711",
+        "address": "123 Main St, Melbourne VIC 3000",
+        "contactPhone": "0390001111",
+        "location": { "latitude": -37.8136, "longitude": 144.9631 }
+      },
+      "fuelPrices": [
+        { "fuelType": "U91", "price": 189.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "P95", "price": 204.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "P98", "price": 214.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "DSL", "price": 198.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "PDSL", "price": 207.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "E10", "price": 186.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "E85", "price": 219.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "LPG", "price": 105.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "B20", "price": 210.0, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "U91", "price": 195.0, "isAvailable": false, "updatedAt": "2026-12-14T07:00:00Z" },
+        { "fuelType": "P95", "price": null, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z" }
+      ],
+      "updatedAt": "2026-12-14T07:00:00Z"
+    },
+    {
+      "fuelStation": {
+        "id": "a019r00000iRqP1AA0",
+        "name": "EG Ampol St Kilda",
+        "brandId": "b-eg",
+        "address": "100 Main St St Kilda VIC 3182",
+        "contactPhone": null,
+        "location": { "latitude": null, "longitude": null }
+      },
+      "fuelPrices": [
+        { "fuelType": "U91", "price": 187.5, "isAvailable": true, "updatedAt": "2026-12-14T06:30:00Z" },
+        { "fuelType": "DSL", "price": 0.0, "isAvailable": true, "updatedAt": "2026-12-14T06:30:00Z" }
+      ],
+      "updatedAt": "2026-12-14T06:30:00Z"
+    },
+    {
+      "fuelStation": {
+        "id": "a019r00000iRqP2AA0",
+        "name": "Ocean Grove Servo",
+        "brandId": "b-ind",
+        "address": "100 Main Rd, Ocean Grove VIC 3226",
+        "location": { "latitude": 0.0, "longitude": 0.0 }
+      },
+      "fuelPrices": [
+        { "fuelType": "U91", "price": 184.9, "isAvailable": true, "updatedAt": "2026-12-14T05:00:00Z" }
+      ],
+      "updatedAt": "2026-12-14T05:00:00Z"
+    }
+  ]
+}

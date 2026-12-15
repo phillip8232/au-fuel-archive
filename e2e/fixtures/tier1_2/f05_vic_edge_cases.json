@@ -1,0 +1,33 @@
+{
+  "fuelPriceDetails": [
+    {
+      "fuelStation": {
+        "id": "vic-edge-01",
+        "name": "Shell Melbourne",
+        "brandId": "SHELL",
+        "address": "120 Collins St, Melbourne VIC 3000",
+        "location": {"latitude": -37.8136, "longitude": 144.9631}
+      },
+      "fuelPrices": [
+        {"fuelType": "U91", "price": 188.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "E10", "price": 186.9, "isAvailable": false, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "P95", "price": null, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "P98", "price": null, "isAvailable": false, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "DSL", "price": 0.0, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "PDSL", "price": -10.0, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"}
+      ]
+    },
+    {
+      "fuelStation": {
+        "id": "vic-edge-02",
+        "name": "BP Unparseable Address",
+        "brandId": "BP",
+        "address": "Corner Princes Hwy",
+        "location": {"latitude": -38.1500, "longitude": 146.5000}
+      },
+      "fuelPrices": [
+        {"fuelType": "U91", "price": 193.5, "isAvailable": true, "updatedAt": "2026-12-14T06:30:00Z"}
+      ]
+    }
+  ]
+}

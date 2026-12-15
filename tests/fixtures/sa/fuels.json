@@ -1,0 +1,7 @@
+{
+  "FuelTypes": [
+    { "FuelId": 2, "Name": "Unleaded" },
+    { "FuelId": 3, "Name": "Diesel" },
+    { "FuelId": 14, "Name": "Premium Diesel" }
+  ]
+}

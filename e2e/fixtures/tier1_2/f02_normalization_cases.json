@@ -1,0 +1,212 @@
+{
+  "nsw_all_fuels": {
+    "stations": [
+      {
+        "stationid": "1001",
+        "brandid": "AMP",
+        "brand": "Ampol",
+        "code": "1001",
+        "name": "Ampol Sydney CBD",
+        "address": "100 George St, Sydney NSW 2000",
+        "location": {"latitude": -33.8688, "longitude": 151.2093},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1099",
+        "brandid": "",
+        "brand": "",
+        "code": "1099",
+        "name": "Independent Newcastle",
+        "address": "50 Hunter St, Newcastle NSW 2300",
+        "location": {"latitude": -32.9283, "longitude": 151.7817},
+        "state": "NSW"
+      }
+    ],
+    "prices": [
+      {"stationcode": 1001, "fueltype": "ULP", "price": 195.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "E10", "price": 193.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "PULP", "price": 211.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "P98", "price": 219.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "DL", "price": 199.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "PDL", "price": 205.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "LPG", "price": 109.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "E85", "price": 185.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "AdBlue", "price": 165.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1099, "fueltype": "U91", "price": 191.9, "lastupdated": "15/12/2026 14:30:00"}
+    ]
+  },
+  "nsw_unknown_and_whitespace_fuels": {
+    "stations": [
+      {
+        "stationid": "1001",
+        "brandid": "AMP",
+        "brand": "Ampol",
+        "code": "1001",
+        "name": "Ampol Sydney CBD",
+        "address": "100 George St, Sydney NSW 2000",
+        "location": {"latitude": -33.8688, "longitude": 151.2093},
+        "state": "NSW"
+      }
+    ],
+    "prices": [
+      {"stationcode": 1001, "fueltype": "  dsl  ", "price": 199.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "PdSl", "price": 205.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": " unleaded ", "price": 195.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "adblue", "price": 164.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "B20", "price": 210.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "EV", "price": 55.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "H2", "price": 999.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "LNG", "price": 145.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "CNG", "price": 140.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "Opal", "price": 220.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "UNKNOWN_FUEL", "price": 190.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1001, "fueltype": "", "price": 190.0, "lastupdated": "15/12/2026 14:30:00"}
+    ]
+  },
+  "nsw_coord_edges": {
+    "stations": [
+      {
+        "stationid": "1001",
+        "brandid": "AMP",
+        "brand": "Ampol",
+        "code": "1001",
+        "name": "Ampol Sydney CBD",
+        "address": "100 George St, Sydney NSW 2000",
+        "location": {"latitude": -33.8688, "longitude": 151.2093},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1002",
+        "brandid": "BP",
+        "brand": "BP",
+        "code": "1002",
+        "name": "BP Parramatta",
+        "address": "25 Church St, Parramatta NSW 2150",
+        "location": {"latitude": -33.8151, "longitude": 151.0011},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1010",
+        "brandid": "CAL",
+        "brand": "Caltex",
+        "code": "1010",
+        "name": "Caltex Zero Coords Orange",
+        "address": "10 Summer St, Orange NSW 2800",
+        "location": {"latitude": 0.0, "longitude": 0.0},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1011",
+        "brandid": "UNI",
+        "brand": "United",
+        "code": "1011",
+        "name": "United Out Of Bounds",
+        "address": "1 Fleet St, Unknown NSW",
+        "location": {"latitude": 51.5, "longitude": -0.1},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1012",
+        "brandid": "BP",
+        "brand": "BP",
+        "code": "1012",
+        "name": "BP Positive Lat",
+        "address": "5 North St, Orange NSW 2800",
+        "location": {"latitude": 33.87, "longitude": 151.21},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1013",
+        "brandid": "AMP",
+        "brand": "Ampol",
+        "code": "1013",
+        "name": "Ampol Null Coords Dubbo",
+        "address": "20 Macquarie St, Dubbo NSW 2830",
+        "location": {"latitude": null, "longitude": null},
+        "state": "NSW"
+      },
+      {
+        "stationid": "1014",
+        "brandid": "BP",
+        "brand": "BP",
+        "code": "1014",
+        "name": "BP Nowra Regional",
+        "address": "90 Princes Hwy, Nowra NSW 2541",
+        "location": {"latitude": -34.8833, "longitude": 150.6000},
+        "state": "NSW"
+      }
+    ],
+    "prices": [
+      {"stationcode": 1001, "fueltype": "U91", "price": 195.9, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1002, "fueltype": "U91", "price": 191.5, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1010, "fueltype": "U91", "price": 210.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1011, "fueltype": "U91", "price": 212.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1012, "fueltype": "U91", "price": 214.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1013, "fueltype": "U91", "price": 216.0, "lastupdated": "15/12/2026 14:30:00"},
+      {"stationcode": 1014, "fueltype": "U91", "price": 218.0, "lastupdated": "15/12/2026 14:30:00"}
+    ]
+  },
+  "vic_melbourne_plus_ballarat": {
+    "fuelPriceDetails": [
+      {
+        "fuelStation": {
+          "id": "vic-st-01",
+          "name": "Shell Coles Express Melbourne",
+          "brandId": "SHELL",
+          "address": "120 Collins St, Melbourne VIC 3000",
+          "location": {"latitude": -37.8136, "longitude": 144.9631}
+        },
+        "fuelPrices": [
+          {"fuelType": "U91", "price": 188.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+          {"fuelType": "E10", "price": 186.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+          {"fuelType": "DSL", "price": 194.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"}
+        ]
+      },
+      {
+        "fuelStation": {
+          "id": "vic-ballarat-01",
+          "name": "BP Ballarat",
+          "brandId": "BP",
+          "address": "300 Sturt St, Ballarat VIC 3350",
+          "location": {"latitude": -37.5622, "longitude": 143.8503}
+        },
+        "fuelPrices": [
+          {"fuelType": "U91", "price": 199.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+          {"fuelType": "DSL", "price": 204.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"}
+        ]
+      }
+    ]
+  },
+  "sa_adelaide_plus_mt_gambier": {
+    "Brands": [
+      {"BrandId": 1, "Name": "X Convenience"},
+      {"BrandId": 2, "Name": "OTR"},
+      {"BrandId": 3, "Name": "BP"}
+    ],
+    "Fuels": [
+      {"FuelId": 2, "Name": "Unleaded"},
+      {"FuelId": 3, "Name": "Diesel"}
+    ],
+    "GeographicRegions": [
+      {"GeoRegionId": 4, "GeoRegionLevel": 3, "Name": "South Australia", "Abbrev": "SA", "GeoRegionParentId": null},
+      {"GeoRegionId": 401, "GeoRegionLevel": 1, "Name": "Adelaide", "Abbrev": "ADL", "GeoRegionParentId": 4},
+      {"GeoRegionId": 409, "GeoRegionLevel": 1, "Name": "Mount Gambier", "Abbrev": "MTG", "GeoRegionParentId": 4}
+    ],
+    "S": [
+      {
+        "S": 71001, "N": "OTR Adelaide CBD", "A": "90 King William St", "B": 2, "P": "5000",
+        "G1": 401, "G2": 40, "G3": 4, "G4": 0, "G5": 0, "Lat": -34.9285, "Lng": 138.6007, "M": "2026-12-15T04:30:00Z"
+      },
+      {
+        "S": 71099, "N": "BP Mount Gambier", "A": "20 Commercial St", "B": 3, "P": "5290",
+        "G1": 409, "G2": 49, "G3": 4, "G4": 0, "G5": 0, "Lat": -37.8284, "Lng": 140.7823, "M": "2026-12-15T04:30:00Z"
+      }
+    ],
+    "SitePrices": [
+      {"SiteId": 71001, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1899},
+      {"SiteId": 71001, "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1979},
+      {"SiteId": 71099, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 2049},
+      {"SiteId": 71099, "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 2129}
+    ]
+  }
+}

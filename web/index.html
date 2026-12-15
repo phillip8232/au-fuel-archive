@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Australian Capital City Fuel Price &amp; Cycle Tracker</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Australian Capital City Fuel Price &amp; Cycle Tracker</h1>
+        <p class="subtitle">
+          Daily retail medians, min–max spreads, and Australian Institute of Petroleum (AIP) Terminal Gate Price (TGP) wholesale margins across all 7 state &amp; territory fuel reporting schemes.
+        </p>
+      </div>
+      <div class="header-meta">
+        <span id="generated-at" class="meta-pill">Loading rollups...</span>
+        <nav id="hf-links" class="hf-links" aria-label="Hugging Face Datasets">
+          <a id="hf-link" class="hf-primary" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices" target="_blank" rel="noopener noreferrer">Hugging Face Dataset</a>
+          <div class="hf-artifacts">
+            <a id="hf-stations" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices/blob/main/stations.parquet" target="_blank" rel="noopener noreferrer">stations.parquet</a>
+            <a id="hf-price-events" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices/tree/main/price_events" target="_blank" rel="noopener noreferrer">price_events/</a>
+            <a id="hf-tgp-daily" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices/blob/main/tgp_daily.parquet" target="_blank" rel="noopener noreferrer">tgp_daily.parquet</a>
+            <a id="hf-latest-state" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices/blob/main/latest_state.parquet" target="_blank" rel="noopener noreferrer">latest_state.parquet</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls card" aria-label="Dashboard filters">
+      <div class="control-group">
+        <label for="city">Capital City</label>
+        <select id="city" name="city" data-city-select></select>
+      </div>
+      <div class="control-group">
+        <label for="fuel">Fuel Type</label>
+        <select id="fuel" name="fuel" data-fuel-select>
+          <option value="U91">U91 — Unleaded 91</option>
+          <option value="E10">E10 — Ethanol 10</option>
+          <option value="DL">DL — Diesel</option>
+        </select>
+      </div>
+      <div class="control-meta">
+        <span id="city-meta" class="meta-pill">Jurisdiction: —</span>
+      </div>
+    </section>
+
+    <section id="summary" class="summary-grid" data-summary aria-live="polite">
+      <article class="card kpi-card">
+        <span class="kpi-label">Selection</span>
+        <strong id="kpi-selection" class="kpi-value">—</strong>
+        <span id="kpi-date" class="kpi-sub">Latest date: —</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Retail Median</span>
+        <strong id="kpi-median" class="kpi-value">—</strong>
+        <span id="kpi-stations" class="kpi-sub">Stations: —</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Daily Min – Max</span>
+        <strong id="kpi-range" class="kpi-value">—</strong>
+        <span class="kpi-sub">Capital-city spread</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Wholesale TGP</span>
+        <strong id="kpi-tgp" class="kpi-value">—</strong>
+        <span id="kpi-tgp-note" class="kpi-sub">AIP weekday benchmark</span>
+      </article>
+      <article class="card kpi-card">
+        <span class="kpi-label">Retail Margin</span>
+        <strong id="kpi-margin" class="kpi-value">—</strong>
+        <span class="kpi-sub">Median retail minus TGP</span>
+      </article>
+    </section>
+
+    <section id="chart-wrap" class="card chart-section" data-chart>
+      <div class="section-header">
+        <div>
+          <h2 id="chart-title">Price Cycle &amp; Wholesale Overlay</h2>
+          <p class="section-note">
+            Solid line: retail median (cpl). Shaded band: daily min–max spread. Dashed line: AIP weekday TGP (U91 &amp; DL only; weekend/holiday and E10 gaps are omitted).
+          </p>
+        </div>
+        <div class="legend" aria-label="Chart legend">
+          <span class="legend-item"><i class="swatch swatch-band"></i>Min–Max Band</span>
+          <span class="legend-item"><i class="swatch swatch-median"></i>Retail Median</span>
+          <span class="legend-item"><i class="swatch swatch-tgp"></i>Wholesale TGP</span>
+        </div>
+      </div>
+      <div class="svg-frame">
+        <svg id="chart" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Fuel price cycle chart"></svg>
+        <div id="chart-tooltip" class="chart-tooltip" hidden></div>
+      </div>
+    </section>
+
+    <section id="daily-table-wrap" class="card">
+      <div class="section-header">
+        <h2>Daily Rollup Breakdown</h2>
+        <span class="section-note">Cents per litre (cpl), newest day first</span>
+      </div>
+      <div class="table-scroll">
+        <table id="daily-table">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Median (cpl)</th>
+              <th scope="col">Min (cpl)</th>
+              <th scope="col">Max (cpl)</th>
+              <th scope="col">TGP (cpl)</th>
+              <th scope="col">Margin (cpl)</th>
+              <th scope="col">Stations</th>
+            </tr>
+          </thead>
+          <tbody id="daily-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="health-section" class="card">
+      <div class="section-header">
+        <h2>Collector &amp; Adapter Health</h2>
+        <div id="status-banner" class="status-banner" data-status-banner>Loading status...</div>
+      </div>
+      <div id="adapter-status" class="table-scroll">
+        <table id="adapter-table">
+          <thead>
+            <tr>
+              <th scope="col">Adapter / State</th>
+              <th scope="col">Status</th>
+              <th scope="col">Stations</th>
+              <th scope="col">Prices</th>
+              <th scope="col">Changed Events</th>
+              <th scope="col">Consecutive Failures</th>
+              <th scope="col">Last Success (UTC)</th>
+              <th scope="col">Last Error</th>
+            </tr>
+          </thead>
+          <tbody id="adapter-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Code licensed under <strong>MIT OR Apache-2.0</strong>. Derived datasets &amp; rollups licensed under <strong>CC-BY 4.0</strong> (subject to upstream WA FuelWatch &amp; AIP TGP terms).
+      </p>
+      <p>
+        Sources: NSW FuelCheck, TAS CBOS, VIC Service Victoria Servo Saver, QLD Fuel Price Reporting, WA FuelWatch, SA CBS SAFPIS, NT MyFuel NT, and AIP Terminal Gate Prices. See <code>ATTRIBUTION.md</code> and <code>DATA_LICENSE</code>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

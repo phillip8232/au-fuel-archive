@@ -1,0 +1,23 @@
+{
+  "BRANDS": {
+    "items": [
+      {"id": "AMP", "name": "Ampol", "description": "Ampol"},
+      {"id": "BP", "name": "BP", "description": "BP"},
+      {"id": "711", "name": "7-Eleven", "description": "7-Eleven"},
+      {"id": "CAL", "name": "Caltex", "description": "Caltex"},
+      {"id": "UNI", "name": "United", "description": "United"}
+    ]
+  },
+  "FUELTYPES": {
+    "items": [
+      {"code": "U91", "name": "Unleaded 91"},
+      {"code": "E10", "name": "Ethanol 94"},
+      {"code": "P95", "name": "Premium 95"},
+      {"code": "P98", "name": "Premium 98"},
+      {"code": "DL", "name": "Diesel"},
+      {"code": "PDL", "name": "Premium Diesel"},
+      {"code": "LPG", "name": "LPG"},
+      {"code": "E85", "name": "Ethanol 85"}
+    ]
+  }
+}

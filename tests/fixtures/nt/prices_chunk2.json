@@ -1,0 +1,14 @@
+[
+  {
+    "FuelOutletIdentifier": "NT11",
+    "AvailableFuel": [
+      { "FuelCode": "ULP", "Price": "224.9", "IsAvailable": true }
+    ]
+  },
+  {
+    "FuelOutletIdentifier": "NT12",
+    "AvailableFuel": [
+      { "FuelCode": "DL", "Price": 235.5, "IsAvailable": true }
+    ]
+  }
+]

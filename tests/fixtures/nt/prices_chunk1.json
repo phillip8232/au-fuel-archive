@@ -1,0 +1,26 @@
+[
+  {
+    "FuelOutletIdentifier": "NT01",
+    "AvailableFuel": [
+      { "FuelCode": "ULP", "Price": 199.9, "IsAvailable": true },
+      { "FuelCode": "DL", "Price": 214.5, "IsAvailable": true },
+      { "FuelCode": "ADBLUE", "Price": 159.9, "IsAvailable": true },
+      { "FuelCode": "LAF", "Price": 230.0, "IsAvailable": true }
+    ]
+  },
+  {
+    "FuelOutletIdentifier": "NT02",
+    "AvailableFuel": [
+      { "FuelCode": "ULP", "Price": 201.5, "IsAvailable": false },
+      { "FuelCode": "DL", "Price": 0.0, "IsAvailable": true }
+    ]
+  },
+  { "FuelOutletIdentifier": "NT03", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 209.9, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT04", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 198.5, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT05", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 199.1, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT06", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 200.5, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT07", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 197.9, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT08", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 202.3, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT09", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 203.9, "IsAvailable": true }] },
+  { "FuelOutletIdentifier": "NT10", "AvailableFuel": [{ "FuelCode": "ULP", "Price": 219.9, "IsAvailable": true }] }
+]

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Broken Dashboard</title>
+</head>
+<body>
+  <select id="city" name="city">
+    <option value="sydney">Sydney</option>
+  </select>
+  <select id="fuel" name="fuel">
+    <option value="U91">U91</option>
+  </select>
+  <script>
+    console.error("Simulated console error in web_bad");
+    fetch("/rollups/missing_404.json");
+    setTimeout(() => {
+      throw new Error("Simulated uncaught runtime error in web_bad");
+    }, 10);
+  </script>
+</body>
+</html>

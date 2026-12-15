@@ -1,0 +1,37 @@
+{
+  "Brands": [
+    {"BrandId": 1, "Name": "Shell"},
+    {"BrandId": 2, "Name": "BP"}
+  ],
+  "Fuels": [
+    {"FuelId": 2, "Name": "Unleaded"},
+    {"FuelId": 12, "Name": "e10"},
+    {"FuelId": 5, "Name": "Premium Unleaded 95"},
+    {"FuelId": 8, "Name": "Premium Unleaded 98"},
+    {"FuelId": 3, "Name": "Diesel"},
+    {"FuelId": 14, "Name": "Premium Diesel"}
+  ],
+  "GeographicRegions": [
+    {"GeoRegionId": 1, "GeoRegionLevel": 3, "Name": "Queensland", "Abbrev": "QLD", "GeoRegionParentId": null},
+    {"GeoRegionId": 101, "GeoRegionLevel": 1, "Name": "Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 1}
+  ],
+  "S": [
+    {
+      "S": 61001, "N": "Shell Brisbane City", "A": "180 Adelaide St", "B": 1, "P": "4000",
+      "G1": 101, "G2": 10, "G3": 1, "G4": 0, "G5": 0, "Lat": -27.4678, "Lng": 153.0251, "M": "2026-12-15T05:00:00Z"
+    },
+    {
+      "S": 61099, "N": "Unknown Region & Brand", "A": "1 Unknown Rd", "B": 99999, "P": "4500",
+      "G1": 99999, "G2": 10, "G3": 1, "G4": 0, "G5": 0, "Lat": -27.2000, "Lng": 152.9500, "M": "2026-12-15T05:00:00Z"
+    }
+  ],
+  "SitePrices": [
+    {"SiteId": 61001, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 1899},
+    {"SiteId": 61001, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 9999},
+    {"SiteId": 61001, "FuelId": 5,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 9990},
+    {"SiteId": 61001, "FuelId": 8,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 9995},
+    {"SiteId": 61001, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 0},
+    {"SiteId": 61001, "FuelId": 14, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": -100},
+    {"SiteId": 61099, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00", "Price": 1929}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "city": "Perth",
+  "slug": "perth",
+  "state": "WA",
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "fuel_type": "U91",
+      "median_cpl": 181.7,
+      "min_cpl": 179.9,
+      "max_cpl": 196.5,
+      "station_count": 2,
+      "tgp_cpl": 186.3,
+      "margin_median_cpl": -4.6
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "E10",
+      "median_cpl": 179.7,
+      "min_cpl": 177.9,
+      "max_cpl": 194.5,
+      "station_count": 2,
+      "tgp_cpl": 186.3,
+      "margin_median_cpl": -6.6
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "DL",
+      "median_cpl": 200.0,
+      "min_cpl": 195.5,
+      "max_cpl": 205.5,
+      "station_count": 2,
+      "tgp_cpl": 191.5,
+      "margin_median_cpl": 8.5
+    }
+  ]
+}

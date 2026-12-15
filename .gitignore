@@ -1,0 +1,14 @@
+**/target/
+**/__pycache__/
+*.pyc
+.build.lock
+**/*.rs.bk
+.env
+.env.*
+!.env.example
+/data/
+/out/
+/rollups/
+/status.json
+.DS_Store
+*.swp

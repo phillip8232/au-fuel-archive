@@ -1,0 +1,38 @@
+{
+  "city": "Melbourne",
+  "slug": "melbourne",
+  "state": "VIC",
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "fuel_type": "U91",
+      "median_cpl": 187.4,
+      "min_cpl": 183.9,
+      "max_cpl": 191.5,
+      "station_count": 2,
+      "tgp_cpl": 184.5,
+      "margin_median_cpl": 2.9
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "E10",
+      "median_cpl": 185.4,
+      "min_cpl": 181.9,
+      "max_cpl": 189.5,
+      "station_count": 2,
+      "tgp_cpl": 184.5,
+      "margin_median_cpl": 0.9
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "DL",
+      "median_cpl": 198.9,
+      "min_cpl": 194.4,
+      "max_cpl": 204.4,
+      "station_count": 2,
+      "tgp_cpl": 190.4,
+      "margin_median_cpl": 8.5
+    }
+  ]
+}

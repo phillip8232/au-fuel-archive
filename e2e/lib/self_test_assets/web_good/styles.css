@@ -1,0 +1,18 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 900px;
+  color: #111827;
+  background: #f9fafb;
+}
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+svg#chart {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}

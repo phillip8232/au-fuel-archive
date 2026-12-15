@@ -1,0 +1,7 @@
+{
+  "brands": [
+    { "id": "b-711", "name": "7-Eleven", "type": "major" },
+    { "id": "b-eg", "name": "Caltex Woolworths", "type": "major" },
+    { "id": "b-ind", "name": "Independant", "type": "independent" }
+  ]
+}

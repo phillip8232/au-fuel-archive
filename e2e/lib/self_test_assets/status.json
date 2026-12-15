@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "overall_status": "ok",
+  "adapters": {
+    "NSW": {
+      "state": "NSW",
+      "status": "ok",
+      "station_count": 3,
+      "price_count": 12,
+      "changed_events": 12,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "TAS": {
+      "state": "TAS",
+      "status": "ok",
+      "station_count": 2,
+      "price_count": 5,
+      "changed_events": 5,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "VIC": {
+      "state": "VIC",
+      "status": "ok",
+      "station_count": 3,
+      "price_count": 10,
+      "changed_events": 10,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "QLD": {
+      "state": "QLD",
+      "status": "ok",
+      "station_count": 3,
+      "price_count": 9,
+      "changed_events": 9,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "WA": {
+      "state": "WA",
+      "status": "ok",
+      "station_count": 4,
+      "price_count": 11,
+      "changed_events": 11,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "SA": {
+      "state": "SA",
+      "status": "ok",
+      "station_count": 2,
+      "price_count": 6,
+      "changed_events": 6,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "NT": {
+      "state": "NT",
+      "status": "ok",
+      "station_count": 15,
+      "price_count": 31,
+      "changed_events": 31,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    }
+  }
+}

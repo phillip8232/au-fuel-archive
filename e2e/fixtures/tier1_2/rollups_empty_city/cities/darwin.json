@@ -1,0 +1,8 @@
+{
+  "city": "Darwin", "slug": "darwin", "state": "NT", "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {"date": "2026-12-15", "fuel_type": "U91", "median_cpl": 203.3, "min_cpl": 200.9, "max_cpl": 206.9, "station_count": 12, "tgp_cpl": 193.6, "margin_median_cpl": 9.7},
+    {"date": "2026-12-15", "fuel_type": "E10", "median_cpl": 200.2, "min_cpl": 198.9, "max_cpl": 201.5, "station_count": 2, "tgp_cpl": null, "margin_median_cpl": null},
+    {"date": "2026-12-15", "fuel_type": "DL", "median_cpl": 212.0, "min_cpl": 209.9, "max_cpl": 215.9, "station_count": 9, "tgp_cpl": 199.0, "margin_median_cpl": 13.0}
+  ]
+}

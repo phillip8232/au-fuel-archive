@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Prices For E85</title>
+    <link>https://www.fuelwatch.wa.gov.au</link>
+    <description>FuelWatch Prices</description>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0800</lastBuildDate>
+    <item>
+      <title>199.9: United Fremantle</title>
+      <description>Address: 88 Queen Victoria St, FREMANTLE</description>
+      <brand>United</brand>
+      <date>2026-12-15</date>
+      <price>199.9</price>
+      <trading-name>United Fremantle</trading-name>
+      <location>FREMANTLE</location>
+      <address>88 Queen Victoria St</address>
+      <phone>(08) 9335 0004</phone>
+      <latitude>-32.049</latitude>
+      <longitude>115.752</longitude>
+      <site-features></site-features>
+      <restrictions></restrictions>
+    </item>
+  </channel>
+</rss>

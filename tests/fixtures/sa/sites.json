@@ -1,0 +1,24 @@
+{
+  "S": [
+    {
+      "S": "51001",
+      "A": "88 Main North Rd, Prospect SA 5082",
+      "N": "OTR Prospect",
+      "B": 10,
+      "P": 5082,
+      "G1": 401,
+      "Lat": -34.8835,
+      "Lng": 138.5992
+    },
+    {
+      "S": 51002,
+      "A": "12 Commercial St, Mount Gambier SA 5290",
+      "N": "X Convenience Mount Gambier",
+      "B": 11,
+      "P": "5290",
+      "G1": 402,
+      "Lat": -37.8284,
+      "Lng": 140.7828
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "overall_status": "degraded",
+  "adapters": {
+    "NSW": {
+      "state": "NSW",
+      "status": "ok",
+      "station_count": 3,
+      "price_count": 12,
+      "changed_events": 12,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "TAS": {
+      "state": "TAS",
+      "status": "ok",
+      "station_count": 2,
+      "price_count": 5,
+      "changed_events": 5,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "VIC": {
+      "state": "VIC",
+      "status": "skipped",
+      "station_count": 3,
+      "price_count": 10,
+      "changed_events": 0,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-14T22:00:00Z",
+      "last_error": null
+    },
+    "QLD": {
+      "state": "QLD",
+      "status": "error",
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 3,
+      "last_success_utc": "2026-12-15T01:00:00Z",
+      "last_error": "HTTP 503 Service Unavailable"
+    },
+    "WA": {
+      "state": "WA",
+      "status": "skipped",
+      "station_count": 4,
+      "price_count": 11,
+      "changed_events": 0,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-14T22:00:00Z",
+      "last_error": null
+    },
+    "SA": {
+      "state": "SA",
+      "status": "ok",
+      "station_count": 2,
+      "price_count": 6,
+      "changed_events": 1,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    },
+    "NT": {
+      "state": "NT",
+      "status": "ok",
+      "station_count": 15,
+      "price_count": 31,
+      "changed_events": 2,
+      "consecutive_failures": 0,
+      "last_success_utc": "2026-12-15T07:00:00Z",
+      "last_error": null
+    }
+  }
+}

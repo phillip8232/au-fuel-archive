@@ -1,0 +1,7 @@
+{
+  "Brands": [
+    { "BrandId": 2, "Name": "BP" },
+    { "BrandId": 5, "Name": "Ampol" },
+    { "BrandId": 99, "Name": "Independant" }
+  ]
+}

@@ -1,0 +1,52 @@
+[package]
+name = "au-fuel-archive"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+description = "Unified Australian 7-state fuel price & TGP collector and change-only Parquet pipeline"
+default-run = "au-fuel-collector"
+
+[lib]
+name = "au_fuel_archive"
+path = "src/lib.rs"
+
+[[bin]]
+name = "au-fuel-collector"
+path = "src/main.rs"
+
+[dependencies]
+# Async runtime & HTTP
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "time", "fs", "io-util", "sync", "signal"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "gzip", "charset", "http2", "system-proxy"] }
+async-trait = "0.1"
+futures = "0.3"
+url = "2.5"
+
+# Serialization & parsing (M1-M3)
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+quick-xml = { version = "0.42", features = ["serialize"] }
+scraper = "0.29"
+regex = "1.13"
+
+# Arrow / Parquet Zstd (M3)
+arrow-array = "60.2"
+arrow-schema = "60.2"
+parquet = { version = "60.2", features = ["arrow", "zstd"] }
+
+# Time, CLI, errors, crypto, logging
+chrono = { version = "0.4.46", features = ["serde"] }
+chrono-tz = { version = "0.10", features = ["serde"] }
+clap = { version = "4.6", features = ["derive", "env"] }
+thiserror = "2.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+uuid = { version = "1.29", features = ["v4", "serde"] }
+base64 = "0.23"
+sha2 = "0.11"
+
+[dev-dependencies]
+tokio-test = "0.4"
+tempfile = "3.27"
+wiremock = "0.6"

@@ -1,0 +1,7 @@
+parquet_inspect/target/
+parquet_inspect/Cargo.lock
+parquet_inspect/.build.lock
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/

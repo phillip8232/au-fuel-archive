@@ -1,0 +1,14 @@
+{
+  "Fuels": [
+    { "FuelId": 2, "Name": "Unleaded" },
+    { "FuelId": 3, "Name": "Diesel" },
+    { "FuelId": 4, "Name": "LPG" },
+    { "FuelId": 5, "Name": "PULP 95/96 RON" },
+    { "FuelId": 8, "Name": "PULP 98 RON" },
+    { "FuelId": 12, "Name": "e10" },
+    { "FuelId": 14, "Name": "Premium Diesel" },
+    { "FuelId": 19, "Name": "e85" },
+    { "FuelId": 21, "Name": "Opal" },
+    { "FuelId": 25, "Name": "AdBlue" }
+  ]
+}

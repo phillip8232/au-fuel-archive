@@ -1,0 +1,10 @@
+name: Broken Workflow
+
+on:
+  push:
+
+jobs:
+  broken:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "missing rust cache, secrets, hybrid schedule, and issue automation"

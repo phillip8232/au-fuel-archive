@@ -1,0 +1,20 @@
+{
+  "title": "Unified Australian Fuel Price & Cycle Archive",
+  "upload_type": "dataset",
+  "description": "Longitudinal change-only Parquet archive and daily capital-city rollups of Australian retail fuel prices across all 7 state/territory reporting schemes (NSW, TAS, VIC, QLD, WA, SA, NT) paired with Australian Institute of Petroleum (AIP) Terminal Gate Prices (TGP).",
+  "creators": [
+    {
+      "name": "au-fuel-archive contributors"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Australia",
+    "fuel prices",
+    "retail fuel cycle",
+    "Terminal Gate Price",
+    "Parquet",
+    "open data"
+  ]
+}

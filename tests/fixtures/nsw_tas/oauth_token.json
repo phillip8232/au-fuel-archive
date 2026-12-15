@@ -1,0 +1,5 @@
+{
+  "access_token": "test-nsw-bearer-token",
+  "token_type": "BearerToken",
+  "expires_in": "43199"
+}

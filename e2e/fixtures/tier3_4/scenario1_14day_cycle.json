@@ -1,0 +1,73 @@
+{
+  "nsw_stations": [
+    {
+      "stationid": "1001",
+      "brandid": "AMP",
+      "brand": "Ampol",
+      "code": "1001",
+      "name": "Ampol Sydney CBD",
+      "address": "100 George St, Sydney NSW 2000",
+      "location": {"latitude": -33.8688, "longitude": 151.2093},
+      "state": "NSW"
+    },
+    {
+      "stationid": "1002",
+      "brandid": "BP",
+      "brand": "BP",
+      "code": "1002",
+      "name": "BP Parramatta",
+      "address": "25 Church St, Parramatta NSW 2150",
+      "location": {"latitude": -33.8151, "longitude": 151.0011},
+      "state": "NSW"
+    },
+    {
+      "stationid": "1003",
+      "brandid": "711",
+      "brand": "7-Eleven",
+      "code": "1003",
+      "name": "7-Eleven Braddon",
+      "address": "15 Lonsdale St, Braddon ACT 2612",
+      "location": {"latitude": -35.2747, "longitude": 149.1329},
+      "state": "NSW"
+    }
+  ],
+  "vic_stations": [
+    {
+      "id": "vic-st-01",
+      "name": "Shell Coles Express Melbourne",
+      "brandId": "SHELL",
+      "address": "120 Collins St, Melbourne VIC 3000",
+      "location": {"latitude": -37.8136, "longitude": 144.9631}
+    },
+    {
+      "id": "vic-st-02",
+      "name": "BP Ballarat Central",
+      "brandId": "BP",
+      "address": "45 Sturt St, Ballarat VIC 3350",
+      "location": {"latitude": -37.5622, "longitude": 143.8503}
+    },
+    {
+      "id": "vic-st-03",
+      "name": "7-Eleven Richmond",
+      "brandId": "711",
+      "address": "210 Swan St, Richmond VIC 3121",
+      "location": {"latitude": -37.8264, "longitude": 145.0018}
+    }
+  ],
+  "schedule": [
+    {"day_offset": -13, "sydney_u91": [215.9, 213.9], "act_u91": 208.9, "sydney_tgp": 182.0, "melb_u91": [211.9, 209.9], "geelong_u91": 205.5, "melb_tgp": 180.0},
+    {"day_offset": -12, "sydney_u91": [213.9, 211.9], "act_u91": 207.9, "sydney_tgp": 182.4, "melb_u91": [209.9, 207.9], "geelong_u91": 204.5, "melb_tgp": 180.4},
+    {"day_offset": -11, "sydney_u91": [210.9, 208.9], "act_u91": 206.9, "sydney_tgp": 182.8, "melb_u91": [206.9, 204.9], "geelong_u91": 203.5, "melb_tgp": 180.8},
+    {"day_offset": -10, "sydney_u91": [207.9, 205.9], "act_u91": 205.9, "sydney_tgp": 183.2, "melb_u91": [203.9, 201.9], "geelong_u91": 202.5, "melb_tgp": 181.2},
+    {"day_offset": -9,  "sydney_u91": [204.9, 202.9], "act_u91": 204.9, "sydney_tgp": 183.6, "melb_u91": [200.9, 198.9], "geelong_u91": 201.5, "melb_tgp": 181.6},
+    {"day_offset": -8,  "sydney_u91": [201.9, 199.9], "act_u91": 203.9, "sydney_tgp": 184.0, "melb_u91": [197.9, 195.9], "geelong_u91": 200.5, "melb_tgp": 182.0},
+    {"day_offset": -7,  "sydney_u91": [198.9, 196.9], "act_u91": 202.9, "sydney_tgp": 184.5, "melb_u91": [194.9, 192.9], "geelong_u91": 199.5, "melb_tgp": 182.5},
+    {"day_offset": -6,  "sydney_u91": [196.9, 194.9], "act_u91": 201.9, "sydney_tgp": 185.0, "melb_u91": [192.9, 190.9], "geelong_u91": 198.5, "melb_tgp": 183.0},
+    {"day_offset": -5,  "sydney_u91": [194.9, 192.9], "act_u91": 200.9, "sydney_tgp": 185.6, "melb_u91": [191.9, 189.9], "geelong_u91": 197.5, "melb_tgp": 183.6},
+    {"day_offset": -4,  "sydney_u91": [193.9, 191.9], "act_u91": 199.9, "sydney_tgp": 186.2, "melb_u91": [190.9, 188.9], "geelong_u91": 196.5, "melb_tgp": 184.2},
+    {"day_offset": -3,  "sydney_u91": [192.9, 190.9], "act_u91": 199.5, "sydney_tgp": 186.8, "melb_u91": [189.9, 187.9], "geelong_u91": 195.5, "melb_tgp": 184.8},
+    {"day_offset": -2,  "sydney_u91": [191.9, 189.9], "act_u91": 198.9, "sydney_tgp": 187.4, "melb_u91": [188.9, 186.9], "geelong_u91": 194.5, "melb_tgp": 185.4},
+    {"day_offset": -1,  "sydney_u91": [191.5, 189.5], "act_u91": 198.5, "sydney_tgp": 188.2, "melb_u91": [188.5, 186.5], "geelong_u91": 194.0, "melb_tgp": 186.2},
+    {"day_offset": 0,   "sydney_u91": [190.9, 188.9], "act_u91": 198.1, "sydney_tgp": 189.1, "melb_u91": [187.9, 185.9], "geelong_u91": 193.5, "melb_tgp": 187.0}
+  ]
+}

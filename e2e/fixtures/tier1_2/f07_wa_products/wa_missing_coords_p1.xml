@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Missing Coords</title>
+    <link>https://www.fuelwatch.wa.gov.au</link>
+    <description>Item without latitude/longitude</description>
+    <item>
+      <title>184.9: BP No Coords Perth</title>
+      <brand>BP</brand>
+      <date>2026-12-15</date>
+      <price>184.9</price>
+      <trading-name>BP No Coords Perth</trading-name>
+      <location>PERTH</location>
+      <address>99 Hay St</address>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,40 @@
+{
+  "stations": [
+    {
+      "id": "vic-st-01",
+      "name": "Shell Coles Express Melbourne",
+      "brandId": "SHELL",
+      "address": "120 Collins St, Melbourne VIC 3000",
+      "location": {"latitude": -37.8136, "longitude": 144.9631}
+    },
+    {
+      "id": "vic-st-02",
+      "name": "BP Geelong Central",
+      "brandId": "BP",
+      "address": "45 Moorabool St, Geelong VIC 3220",
+      "location": {"latitude": -38.1499, "longitude": 144.3617}
+    },
+    {
+      "id": "vic-st-03",
+      "name": "7-Eleven Richmond",
+      "brandId": "711",
+      "address": "210 Swan St, Richmond VIC 3121",
+      "location": {"latitude": -37.8264, "longitude": 145.0018}
+    }
+  ],
+  "brands": [
+    {"id": "SHELL", "name": "Shell"},
+    {"id": "BP", "name": "BP"},
+    {"id": "711", "name": "7-Eleven"}
+  ],
+  "fuelTypes": [
+    {"id": "U91", "name": "Unleaded 91"},
+    {"id": "E10", "name": "E10 Unleaded"},
+    {"id": "P95", "name": "Premium 95"},
+    {"id": "P98", "name": "Premium 98"},
+    {"id": "DSL", "name": "Diesel"},
+    {"id": "PDSL", "name": "Premium Diesel"},
+    {"id": "LPG", "name": "LPG"},
+    {"id": "E85", "name": "E85"}
+  ]
+}

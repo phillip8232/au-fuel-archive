@@ -1,0 +1,84 @@
+{
+  "stations": [
+    {
+      "stationid": "1001",
+      "code": "1001",
+      "brandid": "AMP",
+      "brand": "Ampol",
+      "name": "Ampol Foodary Sydney",
+      "address": "45 George St, Sydney NSW 2000",
+      "state": "NSW",
+      "location": { "latitude": -33.8688, "longitude": 151.2093 }
+    },
+    {
+      "stationid": "1002",
+      "code": "1002",
+      "brandid": "BP",
+      "brand": "BP",
+      "name": "BP Newcastle",
+      "address": "200 Hunter St, Newcastle NSW 2300",
+      "state": "NSW",
+      "location": { "latitude": 0.0, "longitude": 0.0 }
+    },
+    {
+      "stationid": "1003",
+      "code": "1003",
+      "brandid": "711",
+      "brand": "7-Eleven",
+      "name": "7-Eleven Braddon",
+      "address": "101 Northbourne Ave, Braddon ACT 2612",
+      "state": "NSW",
+      "location": { "latitude": -35.2725, "longitude": 149.1292 }
+    },
+    {
+      "stationid": "1004",
+      "code": "1004",
+      "brandid": "EG",
+      "brand": "Caltex Woolworths",
+      "name": "EG Ampol Queanbeyan",
+      "address": "100 Crawford St, Queanbeyan NSW 2620",
+      "state": "NSW",
+      "location": { "latitude": -35.3536, "longitude": 149.2336 }
+    },
+    {
+      "stationid": "7001",
+      "code": "7001",
+      "brandid": "SHL",
+      "brand": "Shell Coles Express",
+      "name": "Coles Express Hobart",
+      "address": "120 Elizabeth St, Hobart TAS 7000",
+      "state": "TAS",
+      "location": { "latitude": -42.8821, "longitude": 147.3272 }
+    },
+    {
+      "stationid": "7002",
+      "code": "7002",
+      "brandid": "UNT",
+      "brand": "United",
+      "name": "United Launceston",
+      "address": "50 Wellington St, Launceston TAS 7250",
+      "state": "TAS",
+      "location": { "latitude": -41.4332, "longitude": 147.1441 }
+    }
+  ],
+  "prices": [
+    { "stationcode": 1001, "state": "NSW", "fueltype": "U91", "price": 195.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "E10", "price": 191.9, "lastupdated": "15/12/2026 01:20:38 PM" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "P95", "price": 210.9, "lastupdated": "15/06/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "P98", "price": 219.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "DL", "price": 203.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "PDL", "price": 209.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "LPG", "price": 109.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "E85", "price": 225.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "B20", "price": 215.0, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1001, "state": "NSW", "fueltype": "EV", "price": 55.0, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1002, "state": "NSW", "fueltype": "U91", "price": 188.5, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1002, "state": "NSW", "fueltype": "DL", "price": 0.0, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1003, "state": "NSW", "fueltype": "U91", "price": 199.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 1004, "state": "NSW", "fueltype": "U91", "price": 194.5, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 7001, "state": "TAS", "fueltype": "U91", "price": 201.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 7001, "state": "TAS", "fueltype": "DL", "price": 212.5, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 7002, "state": "TAS", "fueltype": "U91", "price": 204.9, "lastupdated": "15/12/2026 09:30:00" },
+    { "stationcode": 99999, "state": "NSW", "fueltype": "U91", "price": 190.0, "lastupdated": "15/12/2026 09:30:00" }
+  ]
+}

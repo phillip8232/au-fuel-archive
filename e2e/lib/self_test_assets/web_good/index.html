@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AU Fuel Price &amp; Cycle Archive</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Australian Capital City Fuel Price &amp; Cycle Tracker</h1>
+    <p>
+      Raw Parquet datasets:
+      <a id="hf-link" href="https://huggingface.co/datasets/au-fuel-archive/au-fuel-prices">Hugging Face Datasets</a>
+    </p>
+  </header>
+  <main>
+    <section class="controls">
+      <label for="city">Capital City</label>
+      <select id="city" name="city"></select>
+      <label for="fuel">Fuel Type</label>
+      <select id="fuel" name="fuel">
+        <option value="U91">U91 (Unleaded 91)</option>
+        <option value="E10">E10</option>
+        <option value="DL">DL (Diesel)</option>
+      </select>
+    </section>
+    <section id="summary" data-summary></section>
+    <section id="chart-wrap" data-chart>
+      <svg id="chart" viewBox="0 0 640 240" width="640" height="240"></svg>
+    </section>
+    <section id="adapter-status"></section>
+  </main>
+  <script src="chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

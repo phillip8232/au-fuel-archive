@@ -1,0 +1,22 @@
+name: Collect Daily 24h Jurisdictions and TGP
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  collect-daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Collect WA, VIC, and AIP TGP
+        env:
+          VIC_CONSUMER_ID: ${{ secrets.VIC_CONSUMER_ID }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          cargo build --release
+          ./target/release/au-fuel-collector collect --states DAILY --with-tgp --data-dir ./data --rollups-dir ./rollups --status-file ./status.json
+          ./target/release/au-fuel-collector hf-push --data-dir ./data --rollups-dir ./rollups --status-file ./status.json

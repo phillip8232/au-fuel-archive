@@ -1,0 +1,38 @@
+{
+  "city": "Adelaide",
+  "slug": "adelaide",
+  "state": "SA",
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "fuel_type": "U91",
+      "median_cpl": 188.4,
+      "min_cpl": 186.9,
+      "max_cpl": 197.9,
+      "station_count": 2,
+      "tgp_cpl": 185.9,
+      "margin_median_cpl": 2.5
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "E10",
+      "median_cpl": 186.4,
+      "min_cpl": 184.9,
+      "max_cpl": 195.9,
+      "station_count": 2,
+      "tgp_cpl": 185.9,
+      "margin_median_cpl": 0.5
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "DL",
+      "median_cpl": 199.7,
+      "min_cpl": 195.2,
+      "max_cpl": 205.2,
+      "station_count": 2,
+      "tgp_cpl": 191.2,
+      "margin_median_cpl": 8.5
+    }
+  ]
+}

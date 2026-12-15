@@ -1,0 +1,38 @@
+{
+  "city": "Sydney",
+  "slug": "sydney",
+  "state": "NSW",
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "fuel_type": "U91",
+      "median_cpl": 193.7,
+      "min_cpl": 189.5,
+      "max_cpl": 198.9,
+      "station_count": 3,
+      "tgp_cpl": 186.8,
+      "margin_median_cpl": 6.9
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "E10",
+      "median_cpl": 191.7,
+      "min_cpl": 187.5,
+      "max_cpl": 196.9,
+      "station_count": 3,
+      "tgp_cpl": 186.8,
+      "margin_median_cpl": 4.9
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "DL",
+      "median_cpl": 200.6,
+      "min_cpl": 196.1,
+      "max_cpl": 206.1,
+      "station_count": 3,
+      "tgp_cpl": 192.1,
+      "margin_median_cpl": 8.5
+    }
+  ]
+}

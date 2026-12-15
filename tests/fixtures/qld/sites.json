@@ -1,0 +1,24 @@
+{
+  "S": [
+    {
+      "S": 61001,
+      "A": "100 Ann St, Brisbane QLD 4000",
+      "N": "BP Fortitude Valley",
+      "B": 2,
+      "P": "4006",
+      "G1": 1001,
+      "Lat": -27.4575,
+      "Lng": 153.0354
+    },
+    {
+      "S": "61002",
+      "A": "50 Flinders St, Townsville QLD 4810",
+      "N": "Ampol Townsville",
+      "B": 5,
+      "P": "N/A",
+      "G1": 1002,
+      "Lat": 0.0,
+      "Lng": 0.0
+    }
+  ]
+}

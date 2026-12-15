@@ -1,0 +1,13 @@
+{
+  "SitePrices": [
+    { "SiteId": 61001, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 1859 },
+    { "SiteId": 61001, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 1819 },
+    { "SiteId": 61001, "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 1989 },
+    { "SiteId": 61001, "FuelId": 25, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 1495 },
+    { "SiteId": 61001, "FuelId": 5, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 9999 },
+    { "SiteId": 61001, "FuelId": 8, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 9990 },
+    { "SiteId": 61001, "FuelId": 21, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:15:00Z", "Price": 2100 },
+    { "SiteId": "61002", "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00", "Price": 1915 },
+    { "SiteId": "61002", "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00Z", "Price": 0 }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "stations": [
+    {
+      "stationid": "1001",
+      "brandid": "AMP",
+      "brand": "Ampol",
+      "code": "1001",
+      "name": "Ampol Sydney CBD",
+      "address": "100 George St, Sydney NSW 2000",
+      "location": {"latitude": -33.8688, "longitude": 151.2093},
+      "state": "NSW"
+    },
+    {
+      "stationid": "1003",
+      "brandid": "711",
+      "brand": "7-Eleven",
+      "code": "1003",
+      "name": "7-Eleven Braddon",
+      "address": "15 Lonsdale St, Braddon ACT 2612",
+      "location": {"latitude": -35.2747, "longitude": 149.1329},
+      "state": "NSW"
+    },
+    {
+      "stationid": "1004",
+      "brandid": "BP",
+      "brand": "BP",
+      "code": "1004",
+      "name": "BP Fyshwick",
+      "address": "88 Canberra Ave, Fyshwick ACT 2609",
+      "location": {"latitude": -35.3275, "longitude": 149.1778},
+      "state": "NSW"
+    },
+    {
+      "stationid": "1005",
+      "brandid": "CAL",
+      "brand": "Caltex",
+      "code": "1005",
+      "name": "Caltex Queanbeyan",
+      "address": "42 Bungendore Rd, Queanbeyan NSW 2620",
+      "location": {"latitude": -35.3533, "longitude": 149.2342},
+      "state": "NSW"
+    }
+  ],
+  "prices": [
+    {"stationcode": 1001, "fueltype": "U91", "price": 195.9, "lastupdated": "15/12/2026 14:30:00"},
+    {"stationcode": 1001, "fueltype": "DL", "price": 199.9, "lastupdated": "15/07/2026 14:30:00"},
+    {"stationcode": 1003, "fueltype": "U91", "price": 198.9, "lastupdated": "15/12/2026 14:00:00"},
+    {"stationcode": 1004, "fueltype": "U91", "price": 197.5, "lastupdated": "15/12/2026 14:00:00"},
+    {"stationcode": 1005, "fueltype": "U91", "price": 196.5, "lastupdated": "15/07/2026 14:00:00"}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "Brands": [
+    {"BrandId": 1, "Name": "X Convenience"},
+    {"BrandId": 2, "Name": "OTR"},
+    {"BrandId": 3, "Name": "BP"}
+  ],
+  "Fuels": [
+    {"FuelId": 2, "Name": "Unleaded"},
+    {"FuelId": 12, "Name": "e10"},
+    {"FuelId": 5, "Name": "Premium Unleaded 95"},
+    {"FuelId": 8, "Name": "Premium Unleaded 98"},
+    {"FuelId": 3, "Name": "Diesel"},
+    {"FuelId": 14, "Name": "Premium Diesel"},
+    {"FuelId": 4, "Name": "LPG"}
+  ],
+  "GeographicRegions": [
+    {"GeoRegionId": 4, "GeoRegionLevel": 3, "Name": "South Australia", "Abbrev": "SA", "GeoRegionParentId": null},
+    {"GeoRegionId": 40, "GeoRegionLevel": 2, "Name": "Adelaide Metro", "Abbrev": "ADL", "GeoRegionParentId": 4},
+    {"GeoRegionId": 401, "GeoRegionLevel": 1, "Name": "Adelaide", "Abbrev": "ADL", "GeoRegionParentId": 40},
+    {"GeoRegionId": 402, "GeoRegionLevel": 1, "Name": "Glenelg", "Abbrev": "GLG", "GeoRegionParentId": 40}
+  ],
+  "S": [
+    {
+      "S": 71001,
+      "N": "OTR Adelaide CBD",
+      "A": "90 King William St",
+      "B": 2,
+      "P": "5000",
+      "G1": 401,
+      "G2": 40,
+      "G3": 4,
+      "G4": 0,
+      "G5": 0,
+      "Lat": -34.9285,
+      "Lng": 138.6007,
+      "M": "2026-12-15T04:30:00Z"
+    },
+    {
+      "S": 71002,
+      "N": "X Convenience Glenelg",
+      "A": "55 Anzac Hwy",
+      "B": 1,
+      "P": "5045",
+      "G1": 402,
+      "G2": 40,
+      "G3": 4,
+      "G4": 0,
+      "G5": 0,
+      "Lat": -34.9801,
+      "Lng": 138.515,
+      "M": "2026-12-15T04:30:00Z"
+    }
+  ],
+  "SitePrices": [
+    {"SiteId": 71001, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1899},
+    {"SiteId": 71001, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1879},
+    {"SiteId": 71001, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1979},
+    {"SiteId": 71001, "FuelId": 4,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00", "Price": 1059},
+    {"SiteId": 71002, "FuelId": 2,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:55:00", "Price": 1869},
+    {"SiteId": 71002, "FuelId": 3,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:55:00", "Price": 1959},
+    {"SiteId": 71002, "FuelId": 5,  "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:55:00", "Price": 9999}
+  ]
+}

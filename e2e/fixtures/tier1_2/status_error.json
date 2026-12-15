@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "overall_status": "error",
+  "adapters": {
+    "NSW": {
+      "state": "NSW",
+      "status": "error",
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 4,
+      "last_success_utc": "2026-12-14T20:00:00Z",
+      "last_error": "HTTP 502 Bad Gateway"
+    },
+    "QLD": {
+      "state": "QLD",
+      "status": "error",
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
+      "last_success_utc": "2026-12-15T01:00:00Z",
+      "last_error": "HTTP 503 Service Unavailable"
+    }
+  }
+}

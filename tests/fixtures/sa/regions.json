@@ -1,0 +1,7 @@
+{
+  "GeographicRegions": [
+    { "GeoRegionId": 4, "GeoRegionLevel": 3, "Name": "South Australia", "Abbrev": "SA", "GeoRegionParentId": null },
+    { "GeoRegionId": 401, "GeoRegionLevel": 1, "Name": "PROSPECT", "Abbrev": "", "GeoRegionParentId": 4 },
+    { "GeoRegionId": 402, "GeoRegionLevel": 1, "Name": "MOUNT GAMBIER", "Abbrev": "", "GeoRegionParentId": 4 }
+  ]
+}

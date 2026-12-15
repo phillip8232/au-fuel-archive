@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Prices For Unleaded Petrol</title>
+    <link>https://www.fuelwatch.wa.gov.au</link>
+    <description>FuelWatch Prices</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0800</lastBuildDate>
+    <item>
+      <title>179.9: Caltex St Georges Tce</title>
+      <description>Address: 210 St Georges Tce, PERTH, Phone: (08) 9321 0001</description>
+      <brand>Caltex</brand>
+      <date>2026-12-15</date>
+      <price>179.9</price>
+      <trading-name>Caltex St Georges Tce</trading-name>
+      <location>PERTH</location>
+      <address>210 St Georges Tce</address>
+      <phone>(08) 9321 0001</phone>
+      <latitude>-31.9547</latitude>
+      <longitude>115.8532</longitude>
+      <site-features>Open 24 Hours</site-features>
+      <restrictions></restrictions>
+    </item>
+    <item>
+      <title>183.5: BP Subiaco</title>
+      <description>Address: 150 Hay St, SUBIACO, Phone: (08) 9381 0002</description>
+      <brand>BP</brand>
+      <date>2026-12-15</date>
+      <price>183.5</price>
+      <trading-name>BP Subiaco</trading-name>
+      <location>SUBIACO</location>
+      <address>150 Hay St</address>
+      <phone>(08) 9381 0002</phone>
+      <latitude>-31.9465</latitude>
+      <longitude>115.8266</longitude>
+      <site-features></site-features>
+      <restrictions></restrictions>
+    </item>
+    <item>
+      <title>191.9: Ampol Bunbury</title>
+      <description>Address: 12 Victoria St, BUNBURY, Phone: (08) 9721 0003</description>
+      <brand>Ampol</brand>
+      <date>2026-12-15</date>
+      <price>191.9</price>
+      <trading-name>Ampol Bunbury</trading-name>
+      <location>BUNBURY</location>
+      <address>12 Victoria St</address>
+      <phone>(08) 9721 0003</phone>
+      <latitude>-33.3256</latitude>
+      <longitude>115.6396</longitude>
+      <site-features></site-features>
+      <restrictions></restrictions>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,150 @@
+name: Release and Zenodo Annual Snapshot
+
+on:
+  push:
+    tags:
+      - "v*"
+  release:
+    types: [published]
+  schedule:
+    - cron: "0 2 1 1 *"
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Snapshot version tag (defaults to YYYY.01.01)"
+        required: false
+        type: string
+      publish_zenodo:
+        description: "Publish Zenodo deposition immediately (default leaves draft)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    name: Build & Deposit Annual Archive Snapshot
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install PyYAML
+        run: python3 -m pip install --quiet pyyaml
+
+      - name: Validate CITATION.cff and .zenodo.json metadata
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import yaml
+
+          cff = yaml.safe_load(Path("CITATION.cff").read_text(encoding="utf-8"))
+          assert isinstance(cff, dict) and "cff-version" in cff, "Invalid CITATION.cff"
+          zen = json.loads(Path(".zenodo.json").read_text(encoding="utf-8"))
+          assert str(zen.get("license", "")).lower() == "cc-by-4.0", "Invalid .zenodo.json license"
+          print("Validated CITATION.cff and .zenodo.json")
+          PY
+
+      - name: Resolve snapshot tag
+        run: |
+          if [ -n "${{ inputs.tag_name }}" ]; then
+            TAG="${{ inputs.tag_name }}"
+          elif [ "${{ github.event_name }}" = "release" ] || [[ "${{ github.ref }}" == refs/tags/* ]]; then
+            TAG="${GITHUB_REF_NAME}"
+          else
+            TAG="v$(date -u +%Y.%m.%d)"
+          fi
+          echo "SNAPSHOT_TAG=$TAG" >> "$GITHUB_ENV"
+
+      - name: Pull dataset snapshot from Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: ${{ secrets.HF_REPO || 'au-fuel-archive/au-fuel-prices' }}
+        run: |
+          python3 scripts/hf_sync.py pull \
+            --repo "$HF_REPO" \
+            --data-dir ./snapshot/data \
+            --rollups-dir ./snapshot/rollups \
+            --status-file ./snapshot/status.json \
+            --include-all-events \
+            --allow-missing
+
+      - name: Assemble archive tarball and SHA-256 checksum
+        run: |
+          mkdir -p ./dist ./snapshot_pkg
+          cp DATA_LICENSE ATTRIBUTION.md CITATION.cff .zenodo.json README.md ./snapshot_pkg/
+          cp -r docs ./snapshot_pkg/
+          if [ -d ./snapshot ]; then
+            cp -r ./snapshot/* ./snapshot_pkg/ 2>/dev/null || true
+          fi
+          ARCHIVE="dist/au-fuel-archive-${SNAPSHOT_TAG}.tar.gz"
+          tar -czf "$ARCHIVE" -C ./snapshot_pkg .
+          sha256sum "$ARCHIVE" > "${ARCHIVE}.sha256"
+
+      - name: Deposit snapshot to Zenodo
+        if: secrets.ZENODO_TOKEN != ''
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          PUBLISH_ZENODO: ${{ github.event_name == 'release' || inputs.publish_zenodo == true }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          from pathlib import Path
+
+          token = os.environ["ZENODO_TOKEN"]
+          tag = os.environ["SNAPSHOT_TAG"]
+          publish = os.environ.get("PUBLISH_ZENODO", "false").lower() == "true"
+          archive_path = Path(f"dist/au-fuel-archive-{tag}.tar.gz")
+          metadata = json.loads(Path(".zenodo.json").read_text(encoding="utf-8"))
+          metadata["version"] = tag
+
+          def api_req(method, url, body=None, content_type="application/json"):
+              headers = {"Authorization": f"Bearer {token}"}
+              if body is not None and content_type:
+                  headers["Content-Type"] = content_type
+              req = urllib.request.Request(url, data=body, headers=headers, method=method)
+              with urllib.request.urlopen(req, timeout=120) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          dep = api_req(
+              "POST",
+              "https://zenodo.org/api/deposit/depositions",
+              body=json.dumps({"metadata": metadata}).encode("utf-8"),
+          )
+          dep_id = dep["id"]
+          bucket_url = dep["links"]["bucket"]
+
+          with archive_path.open("rb") as fh:
+              data = fh.read()
+          api_req(
+              "PUT",
+              f"{bucket_url}/{archive_path.name}",
+              body=data,
+              content_type="application/octet-stream",
+          )
+
+          status_label = "draft"
+          doi = dep.get("metadata", {}).get("prereserve_doi", {}).get("doi", "pending")
+          if publish:
+              pub = api_req(
+                  "POST",
+                  f"https://zenodo.org/api/deposit/depositions/{dep_id}/actions/publish",
+              )
+              doi = pub.get("doi", doi)
+              status_label = "published"
+
+          summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_file:
+              with open(summary_file, "a", encoding="utf-8") as sf:
+                  sf.write(f"### Zenodo Snapshot ({status_label})\n- Tag: `{tag}`\n- Deposition ID: `{dep_id}`\n- DOI: `{doi}`\n")
+          PY

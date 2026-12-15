@@ -1,0 +1,428 @@
+{
+  "city": "Adelaide",
+  "slug": "adelaide",
+  "state": "SA",
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "fuel_type": "U91",
+      "median_cpl": 204.2,
+      "min_cpl": 193.7,
+      "max_cpl": 218.7,
+      "station_count": 212,
+      "tgp_cpl": 180.5,
+      "margin_median_cpl": 23.7
+    },
+    {
+      "date": "2026-12-02",
+      "fuel_type": "E10",
+      "median_cpl": 201.1,
+      "min_cpl": 191.3,
+      "max_cpl": 214.9,
+      "station_count": 144,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-02",
+      "fuel_type": "DL",
+      "median_cpl": 199.5,
+      "min_cpl": 191.0,
+      "max_cpl": 211.7,
+      "station_count": 206,
+      "tgp_cpl": 185.4,
+      "margin_median_cpl": 14.1
+    },
+    {
+      "date": "2026-12-03",
+      "fuel_type": "U91",
+      "median_cpl": 199.4,
+      "min_cpl": 187.7,
+      "max_cpl": 215.7,
+      "station_count": 213,
+      "tgp_cpl": 180.9,
+      "margin_median_cpl": 18.5
+    },
+    {
+      "date": "2026-12-03",
+      "fuel_type": "E10",
+      "median_cpl": 196.6,
+      "min_cpl": 185.7,
+      "max_cpl": 212.0,
+      "station_count": 145,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-03",
+      "fuel_type": "DL",
+      "median_cpl": 198.9,
+      "min_cpl": 189.5,
+      "max_cpl": 212.2,
+      "station_count": 207,
+      "tgp_cpl": 185.8,
+      "margin_median_cpl": 13.1
+    },
+    {
+      "date": "2026-12-04",
+      "fuel_type": "U91",
+      "median_cpl": 194.6,
+      "min_cpl": 181.7,
+      "max_cpl": 212.7,
+      "station_count": 214,
+      "tgp_cpl": 181.3,
+      "margin_median_cpl": 13.3
+    },
+    {
+      "date": "2026-12-04",
+      "fuel_type": "E10",
+      "median_cpl": 192.0,
+      "min_cpl": 180.0,
+      "max_cpl": 209.0,
+      "station_count": 146,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-04",
+      "fuel_type": "DL",
+      "median_cpl": 198.4,
+      "min_cpl": 188.1,
+      "max_cpl": 212.8,
+      "station_count": 208,
+      "tgp_cpl": 186.2,
+      "margin_median_cpl": 12.2
+    },
+    {
+      "date": "2026-12-05",
+      "fuel_type": "U91",
+      "median_cpl": 190.0,
+      "min_cpl": 175.9,
+      "max_cpl": 204.5,
+      "station_count": 215,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-05",
+      "fuel_type": "E10",
+      "median_cpl": 187.7,
+      "min_cpl": 174.6,
+      "max_cpl": 201.5,
+      "station_count": 144,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-05",
+      "fuel_type": "DL",
+      "median_cpl": 197.8,
+      "min_cpl": 189.3,
+      "max_cpl": 213.3,
+      "station_count": 209,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-06",
+      "fuel_type": "U91",
+      "median_cpl": 185.1,
+      "min_cpl": 174.6,
+      "max_cpl": 201.4,
+      "station_count": 216,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-06",
+      "fuel_type": "E10",
+      "median_cpl": 183.0,
+      "min_cpl": 173.2,
+      "max_cpl": 198.4,
+      "station_count": 145,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-06",
+      "fuel_type": "DL",
+      "median_cpl": 196.1,
+      "min_cpl": 186.7,
+      "max_cpl": 208.3,
+      "station_count": 210,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-07",
+      "fuel_type": "U91",
+      "median_cpl": 180.7,
+      "min_cpl": 169.0,
+      "max_cpl": 198.8,
+      "station_count": 212,
+      "tgp_cpl": 180.5,
+      "margin_median_cpl": 0.2
+    },
+    {
+      "date": "2026-12-07",
+      "fuel_type": "E10",
+      "median_cpl": 178.8,
+      "min_cpl": 167.9,
+      "max_cpl": 195.8,
+      "station_count": 146,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-07",
+      "fuel_type": "DL",
+      "median_cpl": 195.6,
+      "min_cpl": 185.3,
+      "max_cpl": 208.9,
+      "station_count": 206,
+      "tgp_cpl": 185.4,
+      "margin_median_cpl": 10.2
+    },
+    {
+      "date": "2026-12-08",
+      "fuel_type": "U91",
+      "median_cpl": 178.0,
+      "min_cpl": 165.1,
+      "max_cpl": 192.5,
+      "station_count": 213,
+      "tgp_cpl": 180.9,
+      "margin_median_cpl": -2.9
+    },
+    {
+      "date": "2026-12-08",
+      "fuel_type": "E10",
+      "median_cpl": 176.3,
+      "min_cpl": 164.3,
+      "max_cpl": 190.1,
+      "station_count": 144,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-08",
+      "fuel_type": "DL",
+      "median_cpl": 195.4,
+      "min_cpl": 186.9,
+      "max_cpl": 209.8,
+      "station_count": 207,
+      "tgp_cpl": 185.8,
+      "margin_median_cpl": 9.6
+    },
+    {
+      "date": "2026-12-09",
+      "fuel_type": "U91",
+      "median_cpl": 207.6,
+      "min_cpl": 193.5,
+      "max_cpl": 223.9,
+      "station_count": 214,
+      "tgp_cpl": 181.3,
+      "margin_median_cpl": 26.3
+    },
+    {
+      "date": "2026-12-09",
+      "fuel_type": "E10",
+      "median_cpl": 204.4,
+      "min_cpl": 191.3,
+      "max_cpl": 219.8,
+      "station_count": 145,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-09",
+      "fuel_type": "DL",
+      "median_cpl": 201.0,
+      "min_cpl": 191.6,
+      "max_cpl": 216.5,
+      "station_count": 208,
+      "tgp_cpl": 186.2,
+      "margin_median_cpl": 14.8
+    },
+    {
+      "date": "2026-12-10",
+      "fuel_type": "U91",
+      "median_cpl": 203.0,
+      "min_cpl": 192.5,
+      "max_cpl": 221.1,
+      "station_count": 215,
+      "tgp_cpl": 181.7,
+      "margin_median_cpl": 21.3
+    },
+    {
+      "date": "2026-12-10",
+      "fuel_type": "E10",
+      "median_cpl": 200.0,
+      "min_cpl": 190.2,
+      "max_cpl": 217.0,
+      "station_count": 146,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-10",
+      "fuel_type": "DL",
+      "median_cpl": 199.3,
+      "min_cpl": 189.0,
+      "max_cpl": 211.5,
+      "station_count": 209,
+      "tgp_cpl": 186.6,
+      "margin_median_cpl": 12.7
+    },
+    {
+      "date": "2026-12-11",
+      "fuel_type": "U91",
+      "median_cpl": 198.2,
+      "min_cpl": 186.5,
+      "max_cpl": 212.7,
+      "station_count": 216,
+      "tgp_cpl": 182.1,
+      "margin_median_cpl": 16.1
+    },
+    {
+      "date": "2026-12-11",
+      "fuel_type": "E10",
+      "median_cpl": 195.4,
+      "min_cpl": 184.5,
+      "max_cpl": 209.2,
+      "station_count": 144,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-11",
+      "fuel_type": "DL",
+      "median_cpl": 198.7,
+      "min_cpl": 190.2,
+      "max_cpl": 212.0,
+      "station_count": 210,
+      "tgp_cpl": 187.0,
+      "margin_median_cpl": 11.7
+    },
+    {
+      "date": "2026-12-12",
+      "fuel_type": "U91",
+      "median_cpl": 193.4,
+      "min_cpl": 180.5,
+      "max_cpl": 209.7,
+      "station_count": 212,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-12",
+      "fuel_type": "E10",
+      "median_cpl": 190.9,
+      "min_cpl": 178.9,
+      "max_cpl": 206.3,
+      "station_count": 145,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-12",
+      "fuel_type": "DL",
+      "median_cpl": 198.2,
+      "min_cpl": 188.8,
+      "max_cpl": 212.6,
+      "station_count": 206,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-13",
+      "fuel_type": "U91",
+      "median_cpl": 188.7,
+      "min_cpl": 174.6,
+      "max_cpl": 206.8,
+      "station_count": 213,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-13",
+      "fuel_type": "E10",
+      "median_cpl": 186.4,
+      "min_cpl": 173.3,
+      "max_cpl": 203.4,
+      "station_count": 146,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-13",
+      "fuel_type": "DL",
+      "median_cpl": 197.6,
+      "min_cpl": 187.3,
+      "max_cpl": 213.1,
+      "station_count": 207,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-14",
+      "fuel_type": "U91",
+      "median_cpl": 184.2,
+      "min_cpl": 173.7,
+      "max_cpl": 198.7,
+      "station_count": 214,
+      "tgp_cpl": 181.3,
+      "margin_median_cpl": 2.9
+    },
+    {
+      "date": "2026-12-14",
+      "fuel_type": "E10",
+      "median_cpl": 182.1,
+      "min_cpl": 172.3,
+      "max_cpl": 195.9,
+      "station_count": 144,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-14",
+      "fuel_type": "DL",
+      "median_cpl": 195.9,
+      "min_cpl": 187.4,
+      "max_cpl": 208.1,
+      "station_count": 208,
+      "tgp_cpl": 186.2,
+      "margin_median_cpl": 9.7
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "U91",
+      "median_cpl": 180.0,
+      "min_cpl": 168.3,
+      "max_cpl": 196.3,
+      "station_count": 215,
+      "tgp_cpl": 181.7,
+      "margin_median_cpl": -1.7
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "E10",
+      "median_cpl": 178.2,
+      "min_cpl": 167.3,
+      "max_cpl": 193.6,
+      "station_count": 145,
+      "tgp_cpl": null,
+      "margin_median_cpl": null
+    },
+    {
+      "date": "2026-12-15",
+      "fuel_type": "DL",
+      "median_cpl": 195.4,
+      "min_cpl": 186.0,
+      "max_cpl": 208.7,
+      "station_count": 209,
+      "tgp_cpl": 186.6,
+      "margin_median_cpl": 8.8
+    }
+  ]
+}

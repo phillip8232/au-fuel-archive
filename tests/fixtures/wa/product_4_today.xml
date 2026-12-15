@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Prices For Branded Diesel</title>
+    <item>
+      <title>194.5: Burk Landsdale</title>
+      <brand>Burk</brand>
+      <date>2026-12-15</date>
+      <price>194.5</price>
+      <trading-name>Burk Landsdale &amp; Co</trading-name>
+      <location>LANDSDALE</location>
+      <address>274 Gnangara Rd</address>
+      <latitude>-31.79903000</latitude>
+      <longitude>115.84712600</longitude>
+    </item>
+  </channel>
+</rss>

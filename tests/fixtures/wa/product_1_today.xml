@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Prices For Unleaded Petrol</title>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0800</lastBuildDate>
+    <item>
+      <title>173.3: Burk Landsdale</title>
+      <description>Address: 274 Gnangara Rd, LANDSDALE</description>
+      <brand>Burk</brand>
+      <date>2026-12-15</date>
+      <price>173.3</price>
+      <trading-name>Burk Landsdale &amp; Co</trading-name>
+      <location>LANDSDALE</location>
+      <address>274 Gnangara Rd</address>
+      <phone>0893001111</phone>
+      <latitude>-31.79903000</latitude>
+      <longitude>115.84712600</longitude>
+    </item>
+    <item>
+      <title>181.9: Vibe Bunbury</title>
+      <description>Address: 10 Blair St, BUNBURY</description>
+      <brand>Vibe</brand>
+      <date>2026-12-15</date>
+      <price>181.9</price>
+      <trading-name>Vibe Bunbury</trading-name>
+      <location>BUNBURY</location>
+      <address>10 Blair St</address>
+      <latitude>0.0</latitude>
+      <longitude>0.0</longitude>
+    </item>
+    <item>
+      <title>0.0: Invalid Zero Price</title>
+      <brand>Atlas</brand>
+      <date>2026-12-15</date>
+      <price>0.0</price>
+      <trading-name>Atlas Invalid</trading-name>
+      <location>PERTH</location>
+      <address>1 St Georges Tce</address>
+      <latitude>-31.95</latitude>
+      <longitude>115.86</longitude>
+    </item>
+  </channel>
+</rss>

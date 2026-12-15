@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FuelWatch Prices For LPG</title>
+    <link>https://www.fuelwatch.wa.gov.au</link>
+    <description>FuelWatch Prices</description>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 +0800</lastBuildDate>
+    <item>
+      <title>104.9: BP Subiaco</title>
+      <description>Address: 150 Hay St, SUBIACO</description>
+      <brand>BP</brand>
+      <date>2026-12-15</date>
+      <price>104.9</price>
+      <trading-name>BP Subiaco</trading-name>
+      <location>SUBIACO</location>
+      <address>150 Hay St</address>
+      <phone>(08) 9381 0002</phone>
+      <latitude>-31.9465</latitude>
+      <longitude>115.8266</longitude>
+      <site-features></site-features>
+      <restrictions></restrictions>
+    </item>
+  </channel>
+</rss>

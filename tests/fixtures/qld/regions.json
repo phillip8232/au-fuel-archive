@@ -1,0 +1,8 @@
+{
+  "GeographicRegions": [
+    { "GeoRegionId": 1, "GeoRegionLevel": 3, "Name": "Queensland", "Abbrev": "QLD", "GeoRegionParentId": null },
+    { "GeoRegionId": 100, "GeoRegionLevel": 2, "Name": "Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 1 },
+    { "GeoRegionId": 1001, "GeoRegionLevel": 1, "Name": "FORTITUDE VALLEY", "Abbrev": "", "GeoRegionParentId": 100 },
+    { "GeoRegionId": 1002, "GeoRegionLevel": 1, "Name": "TOWNSVILLE", "Abbrev": "", "GeoRegionParentId": 1 }
+  ]
+}

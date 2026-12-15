@@ -1,0 +1,27 @@
+{
+  "Brands": [
+    { "BrandIdentifier": 1, "BrandName": "United" },
+    { "BrandIdentifier": 2, "BrandName": "Puma" },
+    { "BrandIdentifier": 3, "BrandName": "BP" }
+  ],
+  "Fuels": [
+    { "FuelCode": "ULP", "FuelName": "Unleaded 91" },
+    { "FuelCode": "DL", "FuelName": "Diesel" },
+    { "FuelCode": "ADBLUE", "FuelName": "AdBlue" },
+    { "FuelCode": "LAF", "FuelName": "Low Aromatic Fuel" }
+  ],
+  "Outlets": [
+    { "FuelOutletIdentifier": "NT01", "FuelBrandIdentifier": 1, "OutletName": "United Darwin", "Address": "10 Stuart Hwy", "Suburb": "DARWIN", "Postcode": "0800", "Latitude": -12.4634, "Longitude": 130.8456 },
+    { "FuelOutletIdentifier": "NT02", "FuelBrandIdentifier": 2, "OutletName": "Puma Palmerston", "Address": "20 Roystonea Ave", "Suburb": "Palmerston", "Postcode": "0830", "Latitude": -12.4860, "Longitude": 130.9833 },
+    { "FuelOutletIdentifier": "NT03", "FuelBrandIdentifier": 3, "OutletName": "BP Katherine", "Address": "1501 Stuart Hwy", "Suburb": "Katherine", "Postcode": "0850", "Latitude": -14.4652, "Longitude": 132.2635 },
+    { "FuelOutletIdentifier": "NT04", "FuelBrandIdentifier": 1, "OutletName": "United Winnellie", "Address": "30 Winnellie Rd", "Suburb": "WINNELLIE", "Postcode": "0820", "Latitude": -12.4290, "Longitude": 130.8750 },
+    { "FuelOutletIdentifier": "NT05", "FuelBrandIdentifier": 2, "OutletName": "Puma Berrimah", "Address": "40 Berrimah Rd", "Suburb": "BERRIMAH", "Postcode": "0828", "Latitude": -12.4450, "Longitude": 130.9250 },
+    { "FuelOutletIdentifier": "NT06", "FuelBrandIdentifier": 3, "OutletName": "BP Nightcliff", "Address": "50 Progress Dr", "Suburb": "NIGHTCLIFF", "Postcode": "0810", "Latitude": -12.3820, "Longitude": 130.8490 },
+    { "FuelOutletIdentifier": "NT07", "FuelBrandIdentifier": 1, "OutletName": "United Casuarina", "Address": "60 Trower Rd", "Suburb": "CASUARINA", "Postcode": "0810", "Latitude": -12.3750, "Longitude": 130.8800 },
+    { "FuelOutletIdentifier": "NT08", "FuelBrandIdentifier": 2, "OutletName": "Puma Coolalinga", "Address": "70 Stuart Hwy", "Suburb": "COOLALINGA", "Postcode": "0839", "Latitude": -12.5360, "Longitude": 131.0450 },
+    { "FuelOutletIdentifier": "NT09", "FuelBrandIdentifier": 3, "OutletName": "BP Humpty Doo", "Address": "80 Arnhem Hwy", "Suburb": "HUMPTY DOO", "Postcode": "0836", "Latitude": -12.5730, "Longitude": 131.0920 },
+    { "FuelOutletIdentifier": "NT10", "FuelBrandIdentifier": 1, "OutletName": "United Alice Springs", "Address": "90 South Tce", "Suburb": "ALICE SPRINGS", "Postcode": "0870", "Latitude": -23.7000, "Longitude": 133.8800 },
+    { "FuelOutletIdentifier": "NT11", "FuelBrandIdentifier": 2, "OutletName": "Puma Tennant Creek", "Address": "100 Paterson St", "Suburb": "TENNANT CREEK", "Postcode": "0860", "Latitude": -19.6500, "Longitude": 134.1900 },
+    { "FuelOutletIdentifier": "NT12", "FuelBrandIdentifier": 3, "OutletName": "BP Jabiru", "Address": "110 Tasman Cres", "Suburb": "JABIRU", "Postcode": "0886", "Latitude": -12.6700, "Longitude": 132.8300 }
+  ]
+}

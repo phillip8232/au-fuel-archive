@@ -1,0 +1,101 @@
+{
+  "Brands": [
+    {"BrandId": "BP", "Name": "BP"},
+    {"BrandId": "UNI", "Name": "United"},
+    {"BrandId": "PUM", "Name": "Puma"},
+    {"BrandId": "AMP", "Name": "Ampol"}
+  ],
+  "Fuels": [
+    {"FuelCode": "U91", "Name": "Unleaded 91"},
+    {"FuelCode": "E10", "Name": "E10"},
+    {"FuelCode": "P95", "Name": "Premium 95"},
+    {"FuelCode": "P98", "Name": "Premium 98"},
+    {"FuelCode": "DL", "Name": "Diesel"},
+    {"FuelCode": "PDL", "Name": "Premium Diesel"},
+    {"FuelCode": "LPG", "Name": "LPG"},
+    {"FuelCode": "AdBlue", "Name": "AdBlue"}
+  ],
+  "Outlets": [
+    {"FuelOutletIdentifier": "nt-01", "Name": "BP Darwin City", "Brand": "BP", "Address": "10 Daly St", "Suburb": "Darwin", "Postcode": "0800", "Latitude": -12.4634, "Longitude": 130.8456},
+    {"FuelOutletIdentifier": "nt-02", "Name": "United Stuart Park", "Brand": "United", "Address": "45 Stuart Hwy", "Suburb": "Stuart Park", "Postcode": "0820", "Latitude": -12.4480, "Longitude": 130.8490},
+    {"FuelOutletIdentifier": "nt-03", "Name": "Ampol Winnellie", "Brand": "Ampol", "Address": "320 Stuart Hwy", "Suburb": "Winnellie", "Postcode": "0820", "Latitude": -12.4291, "Longitude": 130.8732},
+    {"FuelOutletIdentifier": "nt-04", "Name": "Puma Casuarina", "Brand": "Puma", "Address": "247 Trower Rd", "Suburb": "Casuarina", "Postcode": "0810", "Latitude": -12.3752, "Longitude": 130.8809},
+    {"FuelOutletIdentifier": "nt-05", "Name": "BP Palmerston", "Brand": "BP", "Address": "15 Chung Wah Tce", "Suburb": "Palmerston", "Postcode": "0830", "Latitude": -12.4860, "Longitude": 130.9830},
+    {"FuelOutletIdentifier": "nt-06", "Name": "United Berrimah", "Brand": "United", "Address": "640 Stuart Hwy", "Suburb": "Berrimah", "Postcode": "0828", "Latitude": -12.4401, "Longitude": 130.9235},
+    {"FuelOutletIdentifier": "nt-07", "Name": "Ampol Coconut Grove", "Brand": "Ampol", "Address": "18 Bagot Rd", "Suburb": "Coconut Grove", "Postcode": "0810", "Latitude": -12.3921, "Longitude": 130.8588},
+    {"FuelOutletIdentifier": "nt-08", "Name": "Puma Nightcliff", "Brand": "Puma", "Address": "88 Progress Dr", "Suburb": "Nightcliff", "Postcode": "0810", "Latitude": -12.3821, "Longitude": 130.8482},
+    {"FuelOutletIdentifier": "nt-09", "Name": "BP Fannie Bay", "Brand": "BP", "Address": "50 Ross Smith Ave", "Suburb": "Fannie Bay", "Postcode": "0820", "Latitude": -12.4339, "Longitude": 130.8355},
+    {"FuelOutletIdentifier": "nt-10", "Name": "United Pinelands", "Brand": "United", "Address": "900 Stuart Hwy", "Suburb": "Pinelands", "Postcode": "0829", "Latitude": -12.4562, "Longitude": 130.9554},
+    {"FuelOutletIdentifier": "nt-11", "Name": "Ampol Coolalinga", "Brand": "Ampol", "Address": "450 Stuart Hwy", "Suburb": "Coolalinga", "Postcode": "0839", "Latitude": -12.5234, "Longitude": 131.0451},
+    {"FuelOutletIdentifier": "nt-12", "Name": "BP Humpty Doo", "Brand": "BP", "Address": "10 Arnhem Hwy", "Suburb": "Humpty Doo", "Postcode": "0836", "Latitude": -12.5738, "Longitude": 131.0952},
+    {"FuelOutletIdentifier": "nt-13", "Name": "Puma Katherine", "Brand": "Puma", "Address": "22 Katherine Tce", "Suburb": "Katherine", "Postcode": "0850", "Latitude": -14.4652, "Longitude": 132.2635},
+    {"FuelOutletIdentifier": "nt-14", "Name": "United Alice Springs", "Brand": "United", "Address": "75 Todd St", "Suburb": "Alice Springs", "Postcode": "0870", "Latitude": -23.6980, "Longitude": 133.8807},
+    {"FuelOutletIdentifier": "nt-15", "Name": "BP Alice Springs South", "Brand": "BP", "Address": "110 Stuart Hwy", "Suburb": "Alice Springs", "Postcode": "0870", "Latitude": -23.7155, "Longitude": 133.8762}
+  ],
+  "OutletPrices": {
+    "nt-01": [
+      {"FuelCode": "U91", "Price": 203.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "E10", "Price": 201.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 212.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-02": [
+      {"FuelCode": "U91", "Price": 201.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 210.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-03": [
+      {"FuelCode": "U91", "Price": 202.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 211.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "AdBlue", "Price": 169.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-04": [
+      {"FuelCode": "U91", "Price": 204.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "P95", "Price": 218.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 213.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-05": [
+      {"FuelCode": "U91", "Price": 200.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "E10", "Price": 198.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 209.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-06": [
+      {"FuelCode": "U91", "Price": 202.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 211.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-07": [
+      {"FuelCode": "U91", "Price": 203.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "PDL", "Price": 219.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-08": [
+      {"FuelCode": "U91", "Price": 204.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "P98", "Price": 225.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-09": [
+      {"FuelCode": "U91", "Price": 203.1, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 212.1, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-10": [
+      {"FuelCode": "U91", "Price": 201.1, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "LPG", "Price": 119.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-11": [
+      {"FuelCode": "U91", "Price": 205.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 214.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-12": [
+      {"FuelCode": "U91", "Price": 206.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 215.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-13": [
+      {"FuelCode": "U91", "Price": 214.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 222.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-14": [
+      {"FuelCode": "U91", "Price": 219.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 229.9, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ],
+    "nt-15": [
+      {"FuelCode": "U91", "Price": 221.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"},
+      {"FuelCode": "DL", "Price": 231.5, "IsAvailable": true, "UpdatedAt": "2026-12-15T05:30:00Z"}
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "fuelPriceDetails": [
+    {
+      "fuelStation": {
+        "id": "vic-st-01",
+        "name": "Shell Coles Express Melbourne",
+        "brandId": "SHELL",
+        "address": "120 Collins St, Melbourne VIC 3000",
+        "location": {
+          "latitude": -37.8136,
+          "longitude": 144.9631
+        }
+      },
+      "fuelPrices": [
+        {"fuelType": "U91", "price": 188.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "E10", "price": 186.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "P95", "price": 203.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "DSL", "price": 194.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"},
+        {"fuelType": "PDSL", "price": 201.9, "isAvailable": true, "updatedAt": "2026-12-14T07:00:00Z"}
+      ]
+    },
+    {
+      "fuelStation": {
+        "id": "vic-st-02",
+        "name": "BP Geelong Central",
+        "brandId": "BP",
+        "address": "45 Moorabool St, Geelong VIC 3220",
+        "location": {
+          "latitude": -38.1499,
+          "longitude": 144.3617
+        }
+      },
+      "fuelPrices": [
+        {"fuelType": "U91", "price": 191.5, "isAvailable": true, "updatedAt": "2026-12-14T06:30:00Z"},
+        {"fuelType": "DSL", "price": 196.5, "isAvailable": true, "updatedAt": "2026-12-14T06:30:00Z"},
+        {"fuelType": "P98", "price": null, "isAvailable": false, "updatedAt": "2026-12-14T06:30:00Z"}
+      ]
+    },
+    {
+      "fuelStation": {
+        "id": "vic-st-03",
+        "name": "7-Eleven Richmond",
+        "brandId": "711",
+        "address": "210 Swan St, Richmond VIC 3121",
+        "location": {
+          "latitude": -37.8264,
+          "longitude": 145.0018
+        }
+      },
+      "fuelPrices": [
+        {"fuelType": "U91", "price": 185.9, "isAvailable": true, "updatedAt": "2026-12-14T07:15:00Z"},
+        {"fuelType": "E10", "price": 183.9, "isAvailable": true, "updatedAt": "2026-12-14T07:15:00Z"},
+        {"fuelType": "DSL", "price": 192.9, "isAvailable": true, "updatedAt": "2026-12-14T07:15:00Z"}
+      ]
+    }
+  ]
+}

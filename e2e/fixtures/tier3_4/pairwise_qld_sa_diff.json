@@ -1,0 +1,161 @@
+{
+  "qld": {
+    "Brands": [
+      {"BrandId": 1, "Name": "Shell"},
+      {"BrandId": 2, "Name": "BP"},
+      {"BrandId": 3, "Name": "Ampol"}
+    ],
+    "Fuels": [
+      {"FuelId": 2, "Name": "Unleaded"},
+      {"FuelId": 12, "Name": "e10"},
+      {"FuelId": 5, "Name": "Premium Unleaded 95"},
+      {"FuelId": 8, "Name": "Premium Unleaded 98"},
+      {"FuelId": 3, "Name": "Diesel"},
+      {"FuelId": 14, "Name": "Premium Diesel"},
+      {"FuelId": 4, "Name": "LPG"},
+      {"FuelId": 19, "Name": "E85"},
+      {"FuelId": 21, "Name": "AdBlue"}
+    ],
+    "GeographicRegions": [
+      {"GeoRegionId": 1, "GeoRegionLevel": 3, "Name": "Queensland", "Abbrev": "QLD", "GeoRegionParentId": null},
+      {"GeoRegionId": 10, "GeoRegionLevel": 2, "Name": "Greater Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 1},
+      {"GeoRegionId": 11, "GeoRegionLevel": 2, "Name": "Townsville Region", "Abbrev": "TSV", "GeoRegionParentId": 1},
+      {"GeoRegionId": 101, "GeoRegionLevel": 1, "Name": "Brisbane", "Abbrev": "BNE", "GeoRegionParentId": 10},
+      {"GeoRegionId": 102, "GeoRegionLevel": 1, "Name": "Fortitude Valley", "Abbrev": "FV", "GeoRegionParentId": 10},
+      {"GeoRegionId": 111, "GeoRegionLevel": 1, "Name": "Townsville", "Abbrev": "TSV", "GeoRegionParentId": 11}
+    ],
+    "S": [
+      {
+        "S": 61001,
+        "N": "Shell Brisbane City",
+        "A": "180 Adelaide St",
+        "B": 1,
+        "P": "4000",
+        "G1": 101,
+        "G2": 10,
+        "G3": 1,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -27.4678,
+        "Lng": 153.0251,
+        "M": "2026-12-15T05:00:00Z"
+      },
+      {
+        "S": 61002,
+        "N": "BP Fortitude Valley",
+        "A": "300 Wickham St",
+        "B": 2,
+        "P": "4006",
+        "G1": 102,
+        "G2": 10,
+        "G3": 1,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -27.4561,
+        "Lng": 153.0352,
+        "M": "2026-12-15T05:00:00Z"
+      },
+      {
+        "S": 61003,
+        "N": "Ampol Townsville",
+        "A": "12 Flinders St",
+        "B": 3,
+        "P": "4810",
+        "G1": 111,
+        "G2": 11,
+        "G3": 1,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -19.259,
+        "Lng": 146.8169,
+        "M": "2026-12-15T05:00:00Z"
+      }
+    ],
+    "SitePrices": [
+      {"SiteId": 61001, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00Z", "Price": 1859},
+      {"SiteId": 61001, "FuelId": 12, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00Z", "Price": 1839},
+      {"SiteId": 61001, "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:00:00Z", "Price": 1999},
+      {"SiteId": 61002, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00Z", "Price": 1899},
+      {"SiteId": 61002, "FuelId": 8, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:45:00Z", "Price": 9999},
+      {"SiteId": 61003, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:30:00Z", "Price": 2059}
+    ]
+  },
+  "sa": {
+    "Brands": [
+      {"BrandId": 1, "Name": "X Convenience"},
+      {"BrandId": 2, "Name": "OTR"},
+      {"BrandId": 3, "Name": "BP"}
+    ],
+    "Fuels": [
+      {"FuelId": 2, "Name": "Unleaded"},
+      {"FuelId": 12, "Name": "e10"},
+      {"FuelId": 5, "Name": "Premium Unleaded 95"},
+      {"FuelId": 8, "Name": "Premium Unleaded 98"},
+      {"FuelId": 3, "Name": "Diesel"},
+      {"FuelId": 14, "Name": "Premium Diesel"},
+      {"FuelId": 4, "Name": "LPG"}
+    ],
+    "GeographicRegions": [
+      {"GeoRegionId": 4, "GeoRegionLevel": 3, "Name": "South Australia", "Abbrev": "SA", "GeoRegionParentId": null},
+      {"GeoRegionId": 40, "GeoRegionLevel": 2, "Name": "Adelaide Metro", "Abbrev": "ADL", "GeoRegionParentId": 4},
+      {"GeoRegionId": 41, "GeoRegionLevel": 2, "Name": "Limestone Coast", "Abbrev": "LSC", "GeoRegionParentId": 4},
+      {"GeoRegionId": 401, "GeoRegionLevel": 1, "Name": "Adelaide", "Abbrev": "ADL", "GeoRegionParentId": 40},
+      {"GeoRegionId": 402, "GeoRegionLevel": 1, "Name": "Glenelg", "Abbrev": "GLG", "GeoRegionParentId": 40},
+      {"GeoRegionId": 411, "GeoRegionLevel": 1, "Name": "Mount Gambier", "Abbrev": "MGB", "GeoRegionParentId": 41}
+    ],
+    "S": [
+      {
+        "S": 71001,
+        "N": "OTR Adelaide CBD",
+        "A": "90 King William St",
+        "B": 2,
+        "P": "5000",
+        "G1": 401,
+        "G2": 40,
+        "G3": 4,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -34.9285,
+        "Lng": 138.6007,
+        "M": "2026-12-15T04:30:00Z"
+      },
+      {
+        "S": 71002,
+        "N": "X Convenience Glenelg",
+        "A": "55 Anzac Hwy",
+        "B": 1,
+        "P": "5045",
+        "G1": 402,
+        "G2": 40,
+        "G3": 4,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -34.9801,
+        "Lng": 138.515,
+        "M": "2026-12-15T04:30:00Z"
+      },
+      {
+        "S": 71003,
+        "N": "BP Mount Gambier",
+        "A": "140 Commercial St E",
+        "B": 3,
+        "P": "5290",
+        "G1": 411,
+        "G2": 41,
+        "G3": 4,
+        "G4": 0,
+        "G5": 0,
+        "Lat": -37.8284,
+        "Lng": 140.7826,
+        "M": "2026-12-15T04:30:00Z"
+      }
+    ],
+    "SitePrices": [
+      {"SiteId": 71001, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00Z", "Price": 1859},
+      {"SiteId": 71001, "FuelId": 3, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T06:10:00Z", "Price": 1979},
+      {"SiteId": 71002, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:55:00Z", "Price": 1869},
+      {"SiteId": 71002, "FuelId": 5, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:55:00Z", "Price": 9999},
+      {"SiteId": 71003, "FuelId": 2, "CollectionMethod": "Q", "TransactionDateUtc": "2026-12-15T05:50:00Z", "Price": 1949}
+    ]
+  }
+}

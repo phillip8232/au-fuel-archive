@@ -1,0 +1,13 @@
+[package]
+name = "parquet_inspect"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+arrow-array = "60.2"
+arrow-schema = "60.2"
+parquet = { version = "60.2", default-features = false, features = ["arrow", "zstd"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
