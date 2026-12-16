@@ -1,66 +1,66 @@
 {
-  "generated_at_utc": "2026-12-15T11:19:50Z",
+  "generated_at_utc": "2026-12-16T17:40:12Z",
   "overall_status": "degraded",
   "adapters": {
     "NSW": {
       "state": "NSW",
       "status": "skipped",
-      "station_count": 2140,
-      "price_count": 6420,
-      "changed_events": 312,
-      "consecutive_failures": 0,
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
-      "last_error": null
+      "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
     "NT": {
       "state": "NT",
       "status": "skipped",
-      "station_count": 68,
-      "price_count": 204,
-      "changed_events": 11,
-      "consecutive_failures": 0,
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
-      "last_error": null
+      "last_error": "missing credentials for nt: NT_USERNAME"
     },
     "QLD": {
       "state": "QLD",
       "status": "skipped",
-      "station_count": 1480,
-      "price_count": 4390,
-      "changed_events": 245,
-      "consecutive_failures": 0,
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
-      "last_error": null
+      "last_error": "missing credentials for qld: QLD_FUEL_TOKEN / QLD_SUBSCRIBER_TOKEN"
     },
     "SA": {
       "state": "SA",
       "status": "skipped",
-      "station_count": 590,
-      "price_count": 1760,
-      "changed_events": 94,
-      "consecutive_failures": 0,
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
-      "last_error": null
+      "last_error": "missing credentials for sa: SA_FUEL_TOKEN / SA_SUBSCRIBER_TOKEN"
     },
     "TAS": {
       "state": "TAS",
       "status": "skipped",
-      "station_count": 182,
-      "price_count": 530,
-      "changed_events": 26,
-      "consecutive_failures": 0,
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
-      "last_error": null
+      "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
     "TGP": {
       "state": "TGP",
-      "status": "ok",
-      "station_count": 7,
-      "price_count": 70,
-      "changed_events": 70,
-      "consecutive_failures": 0,
+      "status": "error",
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 1,
       "last_success_utc": "2026-12-15T11:19:50Z",
-      "last_error": null
+      "last_error": "timeout in tgp after 30s"
     },
     "VIC": {
       "state": "VIC",
@@ -68,18 +68,18 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for vic: VIC_CONSUMER_ID / VIC_FUEL_CONSUMER_ID"
     },
     "WA": {
       "state": "WA",
       "status": "ok",
-      "station_count": 1004,
-      "price_count": 3411,
-      "changed_events": 3409,
+      "station_count": 1003,
+      "price_count": 3409,
+      "changed_events": 1934,
       "consecutive_failures": 0,
-      "last_success_utc": "2026-12-15T11:19:50Z",
+      "last_success_utc": "2026-12-16T17:40:12Z",
       "last_error": null
     }
   }
