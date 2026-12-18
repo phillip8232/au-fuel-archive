@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T13:53:52Z",
+  "generated_at_utc": "2026-12-18T13:30:11Z",
   "dataset_url": "https://huggingface.co/datasets/zone8232/au-fuel-prices",
   "fuels": [
     "U91",
@@ -36,8 +36,8 @@
       "slug": "perth",
       "state": "WA",
       "file": "cities/perth.json",
-      "latest_date": "2026-12-17",
-      "days_count": 6
+      "latest_date": "2026-12-18",
+      "days_count": 7
     },
     {
       "city": "Adelaide",

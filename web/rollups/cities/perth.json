@@ -2,7 +2,7 @@
   "city": "Perth",
   "slug": "perth",
   "state": "WA",
-  "generated_at_utc": "2026-12-17T13:53:52Z",
+  "generated_at_utc": "2026-12-18T13:30:11Z",
   "days": [
     {
       "date": "2026-12-15",
@@ -31,8 +31,8 @@
       "min_cpl": 174.7,
       "max_cpl": 209.9,
       "station_count": 413,
-      "tgp_cpl": 187.3,
-      "margin_median_cpl": 12.6
+      "tgp_cpl": 186.6,
+      "margin_median_cpl": 13.3
     },
     {
       "date": "2026-12-16",
@@ -41,28 +41,38 @@
       "min_cpl": 212.3,
       "max_cpl": 253.9,
       "station_count": 112,
-      "tgp_cpl": 216.7,
-      "margin_median_cpl": 12.7
+      "tgp_cpl": 213.9,
+      "margin_median_cpl": 15.5
     },
     {
       "date": "2026-12-17",
       "fuel_type": "U91",
-      "median_cpl": 199.9,
-      "min_cpl": 174.7,
-      "max_cpl": 236.9,
-      "station_count": 450,
-      "tgp_cpl": 187.3,
-      "margin_median_cpl": 12.6
+      "median_cpl": 203.9,
+      "min_cpl": 203.9,
+      "max_cpl": 203.9,
+      "station_count": 1,
+      "tgp_cpl": 186.3,
+      "margin_median_cpl": 17.6
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "fuel_type": "U91",
+      "median_cpl": 193.9,
+      "min_cpl": 174.7,
+      "max_cpl": 236.9,
+      "station_count": 449,
+      "tgp_cpl": 185.7,
+      "margin_median_cpl": 8.2
+    },
+    {
+      "date": "2026-12-18",
       "fuel_type": "DL",
-      "median_cpl": 234.35,
-      "min_cpl": 212.3,
-      "max_cpl": 255.9,
+      "median_cpl": 233.9,
+      "min_cpl": 211.9,
+      "max_cpl": 255.0,
       "station_count": 222,
-      "tgp_cpl": 216.7,
-      "margin_median_cpl": 17.65
+      "tgp_cpl": 211.7,
+      "margin_median_cpl": 22.2
     }
   ]
 }
