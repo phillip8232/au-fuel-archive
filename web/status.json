@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T12:57:32Z",
+  "generated_at_utc": "2026-12-21T16:25:59Z",
   "overall_status": "degraded",
   "adapters": {
     "NSW": {
@@ -8,7 +8,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 21,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
@@ -18,7 +18,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 21,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nt: NT_USERNAME"
     },
@@ -28,7 +28,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 21,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for qld: QLD_FUEL_TOKEN / QLD_SUBSCRIBER_TOKEN"
     },
@@ -38,7 +38,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 21,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for sa: SA_FUEL_TOKEN / SA_SUBSCRIBER_TOKEN"
     },
@@ -48,7 +48,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 21,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
@@ -57,9 +57,9 @@
       "status": "ok",
       "station_count": 7,
       "price_count": 70,
-      "changed_events": 0,
+      "changed_events": 14,
       "consecutive_failures": 0,
-      "last_success_utc": "2026-12-20T12:57:32Z",
+      "last_success_utc": "2026-12-21T16:25:59Z",
       "last_error": null
     },
     "VIC": {
@@ -68,7 +68,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for vic: VIC_CONSUMER_ID / VIC_FUEL_CONSUMER_ID"
     },
@@ -76,10 +76,10 @@
       "state": "WA",
       "status": "ok",
       "station_count": 1004,
-      "price_count": 3411,
-      "changed_events": 529,
+      "price_count": 3414,
+      "changed_events": 1732,
       "consecutive_failures": 0,
-      "last_success_utc": "2026-12-20T12:57:32Z",
+      "last_success_utc": "2026-12-21T16:25:59Z",
       "last_error": null
     }
   }
