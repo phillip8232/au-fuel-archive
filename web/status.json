@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T15:28:51Z",
-  "overall_status": "degraded",
+  "generated_at_utc": "2027-01-02T14:10:54Z",
+  "overall_status": "error",
   "adapters": {
     "NSW": {
       "state": "NSW",
@@ -8,7 +8,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 55,
+      "consecutive_failures": 58,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
@@ -18,7 +18,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 55,
+      "consecutive_failures": 58,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nt: NT_USERNAME"
     },
@@ -28,7 +28,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 55,
+      "consecutive_failures": 58,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for qld: QLD_FUEL_TOKEN / QLD_SUBSCRIBER_TOKEN"
     },
@@ -38,7 +38,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 55,
+      "consecutive_failures": 58,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for sa: SA_FUEL_TOKEN / SA_SUBSCRIBER_TOKEN"
     },
@@ -48,19 +48,19 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 55,
+      "consecutive_failures": 58,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for nsw_tas: NSW_FUEL_API_KEY / NSW_API_KEY"
     },
     "TGP": {
       "state": "TGP",
-      "status": "ok",
-      "station_count": 7,
-      "price_count": 70,
-      "changed_events": 14,
-      "consecutive_failures": 0,
+      "status": "error",
+      "station_count": 0,
+      "price_count": 0,
+      "changed_events": 0,
+      "consecutive_failures": 1,
       "last_success_utc": "2027-01-01T15:28:51Z",
-      "last_error": null
+      "last_error": "parse error in tgp: no <table class=\"tgptable\"> elements found in AIP HTML"
     },
     "VIC": {
       "state": "VIC",
@@ -68,7 +68,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "last_success_utc": "2026-12-15T07:00:00Z",
       "last_error": "missing credentials for vic: VIC_CONSUMER_ID / VIC_FUEL_CONSUMER_ID"
     },
@@ -78,7 +78,7 @@
       "station_count": 0,
       "price_count": 0,
       "changed_events": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success_utc": "2026-12-30T14:47:49Z",
       "last_error": "timeout in wa after 30s"
     }
